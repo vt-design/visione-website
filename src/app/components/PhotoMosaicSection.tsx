@@ -1,5 +1,6 @@
 import { useCallback, useEffect, useRef, useState } from "react";
 import { useNearViewport } from "./LazyImg";
+import { Link } from "react-router-dom";
 import {
     Dialog,
     DialogContent,
@@ -833,13 +834,14 @@ export default function PhotoMosaicSection() {
                 </div>
 
                 <div className="text-center pt-4">
-                    <button
-                        // onClick={() => onNavigate("galeria")}
-                        className="btn-wipe btn-wipe-primary px-8 py-4 bg-[#a5cd38] text-[#1a1c18] font-bold text-xs tracking-wider uppercase rounded-xs shadow-lg inline-flex items-center gap-3"
+                    <Link
+                        to="/proyectos"
+                        onClick={() => window.scrollTo({ top: 0 })}
+                        className="btn-wipe btn-wipe-primary px-8 py-4 bg-[#a5cd38] text-[#1a1c18] font-bold text-xs tracking-wider uppercase rounded-xs shadow-lg inline-flex items-center gap-3 cursor-pointer"
                     >
                         <span>Ver Galería Completa</span>
                         <ArrowRight size={16} />
-                    </button>
+                    </Link>
                 </div>
             </div>
 
