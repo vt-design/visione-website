@@ -6,11 +6,10 @@ import {
 } from "lucide-react";
 import { Navbar } from "./components/Navbar";
 import { Footer } from "./components/Footer";
-import { Avatar, AvatarImage, AvatarFallback } from "./components/ui/avatar";
 import { Link } from "react-router-dom";
 import PhotoMosaicSection from "./components/PhotoMosaicSection";
 import { usePageMeta } from "./seo";
-import { LazyImg, PLACEHOLDER, useNearViewport } from "./components/LazyImg";
+import { LazyImg, usePreloadImages } from "./components/LazyImg";
 
 // ─── DATA & CONSTANTS ────────────────────────────────────────────────────────
 
@@ -125,6 +124,7 @@ const REVIEWS = [
     name: "Sebastián",
     company: "Todo Tartas",
     photo: "/images/imagen-review-1.webp",
+    focus: "center 60%",
   },
   {
     quote:
@@ -132,6 +132,7 @@ const REVIEWS = [
     name: "Martín",
     company: "Hus Realty",
     photo: "/images/imagen-review-2.webp",
+    focus: "center 40%",
   },
   {
     quote:
@@ -139,6 +140,7 @@ const REVIEWS = [
     name: "Tomas",
     company: "Salaya Romera",
     photo: "/images/imagen-review-3.webp",
+    focus: "center 25%",
   },
 ];
 
@@ -164,7 +166,7 @@ function HeroSlideCopy({
       }`}
     >
       <div className="h-[11rem] sm:h-[12rem] lg:h-[18rem] flex items-center">
-        <h1 className="ff-display text-[clamp(1.4rem,6vw,4.5rem)] font-bold tracking-tight text-white uppercase leading-[1.05] font-audiowide">
+        <h1 className="ff-display text-[clamp(2rem,9.5vw,4.5rem)] font-bold tracking-tight text-white uppercase leading-[1.05] font-audiowide">
           {slide.titleLines.map((line, lineIndex) => (
             <span key={lineIndex} className="block whitespace-nowrap">
               {line.map((segment, segmentIndex) => (
@@ -212,10 +214,8 @@ export default function HomePage() {
   const [reviewIndex, setReviewIndex] = useState(0);
   const [incoming, setIncoming] = useState<{ idx: number; key: number } | null>(null);
   const heroIndexRef = useRef(0);
-  const logosRef = useRef<HTMLElement>(null);
-  const logosNear = useNearViewport(logosRef);
-  const reviewRef = useRef<HTMLDivElement>(null);
-  const reviewNear = useNearViewport(reviewRef);
+  // Las otras reseñas todavía no se ven: pedir sus fotos ya para que el cambio sea instantáneo.
+  usePreloadImages(REVIEWS.map((review) => review.photo));
 
   const handleNav = () => {
     window.scrollTo({ top: 0, behavior: "smooth" });
@@ -382,7 +382,7 @@ export default function HomePage() {
         </section>
 
         {/* TRUST BAR */}
-        <section ref={logosRef} className="bg-white border-y border-black/10 py-8 shadow-sm overflow-hidden">
+        <section className="bg-white border-y border-black/10 py-8 shadow-sm overflow-hidden">
           <div className="max-w-7xl mx-auto px-6 md:px-12 mb-4 text-center">
             {/*<span className="text-[11px] font-mono font-bold text-[#637f1d] uppercase tracking-widest">
               CONFIAN EN NUESTRA INGENIERÍA VISUAL
@@ -398,7 +398,7 @@ export default function HomePage() {
                   className="flex items-center justify-center p-3 bg-[#F8F9FA] border border-black/10 rounded-sm cursor-pointer max-w-[180px] max-h-[90px] h-20 w-44"
                 >
                   <img
-                    src={logosNear ? logo.src : PLACEHOLDER}
+                    src={logo.src}
                     alt={logo.name}
                     decoding="async"
                     className="max-w-[150px] max-h-[60px] w-auto h-auto object-contain"
@@ -487,20 +487,19 @@ export default function HomePage() {
             <div className="w-16 h-1 bg-[#a5cd38] mx-auto"></div>
           </div>
 
-          <div ref={reviewRef} className="max-w-5xl mx-auto bg-card p-5 md:p-8 border border-border rounded-sm shadow-lg relative flex flex-col md:flex-row items-stretch md:items-center gap-6 md:gap-8">
-            <Avatar
-              key={reviewIndex}
-              className="w-full h-56 sm:h-72 md:w-[46%] md:h-72 lg:h-80 rounded-sm border border-border"
-            >
-              <AvatarImage
-                src={reviewNear ? REVIEWS[reviewIndex].photo : undefined}
-                alt="Retrato ilustrativo de cliente"
-                className="object-cover"
+          <div className="max-w-5xl mx-auto bg-card p-5 md:p-8 border border-border rounded-sm shadow-lg relative flex flex-col md:flex-row items-stretch md:items-center gap-6 md:gap-8">
+            {/* Las fotos están recortadas a 3:2: en celulares el marco usa esa misma proporción. */}
+            <div className="relative w-full aspect-[3/2] md:aspect-auto md:w-[46%] md:h-72 lg:h-80 shrink-0 overflow-hidden rounded-sm border border-border bg-secondary">
+              <img
+                src={REVIEWS[reviewIndex].photo}
+                alt={`Trabajo para ${REVIEWS[reviewIndex].company}`}
+                width={1080}
+                height={720}
+                decoding="async"
+                style={{ objectPosition: REVIEWS[reviewIndex].focus }}
+                className="absolute inset-0 h-full w-full object-cover"
               />
-              <AvatarFallback className="rounded-sm bg-secondary text-foreground font-bold text-xl">
-                {REVIEWS[reviewIndex].name.split(" ").map((part) => part[0]).join("")}
-              </AvatarFallback>
-            </Avatar>
+            </div>
             <div className="min-w-0 flex-1">
               <p className="text-base sm:text-lg text-[#1a1c18]/90 font-light italic leading-relaxed mb-6">
                 "{REVIEWS[reviewIndex].quote}"

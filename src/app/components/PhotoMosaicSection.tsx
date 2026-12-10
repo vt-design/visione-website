@@ -1,5 +1,4 @@
 import { useCallback, useEffect, useRef, useState } from "react";
-import { useNearViewport } from "./LazyImg";
 import { Link } from "react-router-dom";
 import {
     Dialog,
@@ -530,7 +529,6 @@ function runCardFlip(origin: FlipOrigin, dialog: HTMLElement, mode: "open" | "cl
 
 export default function PhotoMosaicSection() {
     const mosaicRef = useRef<HTMLDivElement | null>(null);
-    const mosaicNear = useNearViewport(mosaicRef);
     const thumbnailRailRef = useRef<HTMLDivElement | null>(null);
     const flipOriginRef = useRef<FlipOrigin | null>(null);
     const photoTouchStartRef = useRef<{ x: number; y: number } | null>(null);
@@ -753,7 +751,7 @@ export default function PhotoMosaicSection() {
                             <g clipPath={clipPath}>
                                 <image
                                     className="home-collage-image"
-                                    href={mosaicNear ? tile.url : undefined}
+                                    href={tile.url}
                                     x={x}
                                     y={y}
                                     width={width}
@@ -944,7 +942,6 @@ export default function PhotoMosaicSection() {
                                                 src={photo.url}
                                                 alt=""
                                                 className="h-full w-full object-cover"
-                                                loading="lazy"
                                                 draggable={false}
                                             />
                                         </Button>

@@ -1,6 +1,5 @@
 import { useCallback, useEffect, useRef, useState } from "react"
 import { ChevronLeft, ChevronRight } from "lucide-react"
-import { useNearViewport } from "./LazyImg"
 
 interface Comparison {
   title: string
@@ -205,15 +204,13 @@ function CompareSlider({
 }
 
 export function BeforeAfterSection() {
-  const sectionRef = useRef<HTMLElement | null>(null)
-  const near = useNearViewport(sectionRef)
   const [index, setIndex] = useState(0)
   const current = COMPARISONS[index]
   const go = (direction: -1 | 1) =>
     setIndex((i) => (i + direction + COMPARISONS.length) % COMPARISONS.length)
 
   return (
-    <section ref={sectionRef} className="py-20 border-b border-black/5">
+    <section className="py-20 border-b border-black/5">
       <div className="max-w-5xl mx-auto px-6 md:px-12 space-y-12">
         <div className="text-center max-w-2xl mx-auto space-y-2">
           <h2 className="ff-display font-['Audiowide'] text-2xl md:text-4xl font-bold tracking-tight text-[#1a1c18] uppercase">
@@ -239,7 +236,7 @@ export function BeforeAfterSection() {
                 }`}
                 aria-hidden={i !== index}
               >
-                <CompareSlider item={item} active={i === index} load={near} />
+                <CompareSlider item={item} active={i === index} load />
               </div>
             ))}
           </div>

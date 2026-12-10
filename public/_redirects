@@ -1,0 +1,9 @@
+# Clean domains: redirect all paths to visione.com.ar
+https://visionepublicidad.ar/* https://visione.com.ar/:splat 301!
+https://www.visionepublicidad.ar/* https://visione.com.ar/:splat 301!
+https://visione.ar/* https://visione.com.ar/:splat 301!
+https://www.visione.ar/* https://visione.com.ar/:splat 301!
+
+# Hacked domain: redirect ONLY the homepage so old spam URLs return 404
+https://visionepublicidad.com.ar/ https://visione.com.ar/ 301!
+https://www.visionepublicidad.com.ar/ https://visione.com.ar/ 301!

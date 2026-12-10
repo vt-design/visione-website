@@ -4,7 +4,7 @@ import { Footer } from "./Footer"
 import { ArrowLeft, ArrowRight } from "lucide-react"
 import { Link, useParams } from "react-router-dom"
 import NotFoundPage from "../NotFoundPage"
-import { LazyImg } from "./LazyImg"
+import { LazyImg, usePreloadImages } from "./LazyImg"
 import { usePageMeta } from "../seo"
 import servicePageData from "@/data/servicios.json"
 
@@ -18,6 +18,7 @@ function PhotoCarousel({ images, initialImage, title }: PhotoCarouselProps) {
   const initialIndex = Math.max(images.indexOf(initialImage), 0)
   const [currentIndex, setCurrentIndex] = useState(initialIndex)
   const hasMultipleImages = images.length > 1
+  usePreloadImages(images)
 
   const showPrevious = () => {
     setCurrentIndex((index) => (index - 1 + images.length) % images.length)

@@ -360,6 +360,19 @@
   }
 }
 
+/* Sin hover (celulares) o en el collage de mobile: el "Ver proyecto" queda
+   siempre visible, para que se entienda que cada foto se puede abrir. */
+@media (hover: none), (max-width: 767px) {
+  .home-collage-caption {
+    opacity: 1;
+    transform: none;
+  }
+
+  .home-collage-caption-rule {
+    transform: scaleX(1);
+  }
+}
+
 @media (max-width: 767px) {
   .home-collage-desktop {
     display: none;

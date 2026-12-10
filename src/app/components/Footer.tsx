@@ -14,7 +14,7 @@ export function Footer() {
           <Link to="/" onClick={handleNav}
             className="ff-display font-['Audiowide'] text-2xl font-bold tracking-wider text-white hover:text-[#a5cd38] transition-colors text-left"
           >
-            <img alt="Visione Publicidad" src="/images/logos/texto-logo-visione.png" loading="lazy" decoding="async" width={640} height={78} className="w-3/4 h-auto" />
+            <img alt="Visione Publicidad" src="/images/logos/texto-logo-visione.png" decoding="async" width={640} height={78} className="w-3/4 h-auto" />
           </Link>
           <p className="text-md text-white/60 leading-normal pt-2">
             Desarrollamos soluciones integrales de revestimientos, cartelería y gráfica corporativa para empresas de todo el país.
