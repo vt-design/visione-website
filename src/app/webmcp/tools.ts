@@ -3,6 +3,7 @@
 // Spec: https://webmachinelearning.github.io/webmcp/
 // Este módulo se descarga solo si el navegador expone document.modelContext.
 import servicios from "@/data/servicios.json";
+import subservicios from "@/data/subservicios.json";
 import { CONTACT_INFO, buildWhatsAppQuoteUrl } from "../contacto";
 import { SITE_URL } from "../seo";
 
@@ -31,6 +32,10 @@ const PAGES: Record<string, string> = {
   "/proyectos": "Galería de trabajos realizados",
   "/contacto": "Contacto y formulario de presupuesto",
   ...Object.fromEntries(SERVICE_KEYS.map((k) => [`/soluciones/${k}`, SERVICES[k].title])),
+  ...Object.fromEntries(
+    Object.entries(subservicios as Record<string, { title: string }>).map(([k, v]) => [`/soluciones/${k}`, v.title]),
+  ),
+  "/guias/permisos-carteles-caba": "Guía: permisos para carteles y marquesinas en CABA (Ley 2936)",
 };
 
 const QUOTE_SERVICES = ["Revestimientos", "Cartelería y Corpóreos", "Gráfica corporativa", "Proyecto Integral"];

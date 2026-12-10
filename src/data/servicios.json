@@ -2,9 +2,9 @@
   "carteleria": {
     "title": "Cartelería y Corpóreos",
     "subtitle": "Diseño, materiales e iluminación para darle identidad a cada espacio.",
-    "seoH1": "Cartelería y letras corpóreas",
-    "seoTitle": "Letras Corpóreas, Marquesinas y Tótems LED en CABA | Visione",
-    "seoDescription": "Fabricamos letras corpóreas, marquesinas, carteles salientes y tótems en acrílico, chapa y acero inoxidable, con iluminación LED. Diseño e instalación.",
+    "seoH1": "Carteles para negocios y locales comerciales",
+    "seoTitle": "Carteles para Negocios y Locales en CABA y GBA | Visione",
+    "seoDescription": "Carteles para negocios y locales: luminosos, de chapa, acrílico o acero, marquesinas y tótems. Fabricación e instalación en CABA, GBA y todo el país.",
     "heroImg": "/images/soluciones/carteleria/carteleria-foto-principal.webp",
     "heroFocus": "35% center",
     "features": [
@@ -104,9 +104,9 @@
   "grafica": {
     "title": "Gráfica Corporativa & Vinilos",
     "subtitle": "Soluciones de impresión digital de alta fidelidad, vinilos decorativos y rotulación de vehículos.",
-    "seoH1": "Gráfica corporativa, vinilos y ploteo de vehículos",
-    "seoTitle": "Vinilos, Rotulación de Vehículos y Gráfica | Visione",
-    "seoDescription": "Impresión de gran formato, vinilos decorativos y esmerilados, y rotulación de flotas y vehículos para empresas y locales. Pedí tu presupuesto.",
+    "seoH1": "Gráfica publicitaria y rotulación comercial para empresas",
+    "seoTitle": "Gráfica Publicitaria y Rotulación para Empresas | Visione",
+    "seoDescription": "Gráfica publicitaria para empresas y locales: rotulación de vidrieras, vinilos, ploteo de vehículos y lonas de gran formato. Diseño e instalación en CABA y GBA.",
     "heroImg": "/images/soluciones/grafica/grafica-foto-principal.webp",
     "features": [
       {
@@ -172,15 +172,23 @@
           "to": "/soluciones/gigantografias",
           "label": "Ver gigantografías"
         }
+      },
+      {
+        "q": "¿Las lonas con publicidad necesitan permiso en CABA?",
+        "a": "Sí. La Ley 2936 regula los anuncios que se ven desde la vía pública, incluidas las lonas y gigantografías. Para la publicidad sobre vallas de obra y terrenos baldíos el trámite es más simple: la documentación tiene carácter de declaración jurada y, si cumple los requisitos, el permiso se considera otorgado al presentarla.",
+        "link": {
+          "to": "/guias/permisos-carteles-caba",
+          "label": "Ver la guía de permisos en CABA"
+        }
       }
     ]
   },
   "revestimientos": {
     "title": "Revestimientos",
     "subtitle": "Transformamos frentes y edificios con revestimientos que combinan diseño, volumen y personalidad. Plegados, calados y diferentes formas crean superficies únicas que renuevan la imagen arquitectónica.",
-    "seoH1": "Revestimientos de frentes en ACM y chapa",
-    "seoTitle": "Revestimiento de Fachadas en ACM y Chapa | Visione",
-    "seoDescription": "Revestimos frentes y edificios con aluminio compuesto (ACM) y chapa galvanizada plegada o calada. Diseño, fabricación e instalación en todo el país.",
+    "seoH1": "Revestimiento de fachadas y frentes de locales en ACM y chapa",
+    "seoTitle": "Revestimiento de Fachadas y Frentes de Locales | Visione",
+    "seoDescription": "Revestimos fachadas y frentes de locales en ACM (aluminio compuesto) y chapa calada o plegada. Diseño, fabricación e instalación en CABA, GBA y todo el país.",
     "heroImg": "/images/soluciones/revestimientos/revestimientos-foto-principal.webp",
     "features": [
       {
@@ -230,6 +238,14 @@
       {
         "q": "¿Se puede revestir un frente sin hacer obra?",
         "a": "En general sí: los paneles se fijan sobre una estructura de perfiles colocada sobre la fachada existente, sin demolerla. Así se renueva la imagen de un local o un edificio en poco tiempo y se pueden sumar letras corpóreas e iluminación."
+      },
+      {
+        "q": "¿Se puede poner el cartel sobre el frente revestido?",
+        "a": "Sí. Un frente revestido en ACM o chapa es una buena base para letras corpóreas o un cartel frontal, y conviene planificar las dos cosas juntas. En la Ciudad de Buenos Aires el cartel necesita permiso según la Ley 2936, y las medidas permitidas dependen de la zona.",
+        "link": {
+          "to": "/guias/permisos-carteles-caba",
+          "label": "Ver la guía de permisos en CABA"
+        }
       }
     ]
   }

@@ -268,7 +268,7 @@ function ServicePageContent({
                           to={`/soluciones/${item.slug}`}
                           onClick={() => window.scrollTo({ top: 0 })}
                           aria-label={`Leer más sobre ${item.slugLabel ?? item.title}`}
-                          className="group text-xs font-bold tracking-wider uppercase text-[#637f1d] hover:text-[#1a1c18] inline-flex items-center gap-2 border-b-2 border-[#637f1d] hover:border-[#1a1c18] pb-1 transition-colors cursor-pointer"
+                          className="group text-xs font-bold tracking-wider uppercase text-[#5b761a] hover:text-[#1a1c18] inline-flex items-center gap-2 border-b-2 border-[#5b761a] hover:border-[#1a1c18] pb-1 transition-colors cursor-pointer"
                         >
                           <span>Leer más</span>
                           <ArrowRight size={14} className="group-hover:translate-x-1 transition-transform" />
@@ -277,7 +277,7 @@ function ServicePageContent({
                       <Link
                         to={`/proyectos?filtro=${servicio}`}
                         onClick={() => window.scrollTo({ top: 0 })}
-                        className="group text-xs font-bold tracking-wider uppercase text-[#637f1d] hover:text-[#1a1c18] inline-flex items-center gap-2 border-b-2 border-[#637f1d] hover:border-[#1a1c18] pb-1 transition-colors cursor-pointer"
+                        className="group text-xs font-bold tracking-wider uppercase text-[#5b761a] hover:text-[#1a1c18] inline-flex items-center gap-2 border-b-2 border-[#5b761a] hover:border-[#1a1c18] pb-1 transition-colors cursor-pointer"
                       >
                         <span>Ver más fotos</span>
                         <ArrowRight size={14} className="group-hover:translate-x-1 transition-transform" />

@@ -1,5 +1,6 @@
 // Guía: permisos para carteles, salientes y marquesinas en la Ciudad de Buenos Aires.
-// Resume la Ley 2936 de Publicidad Exterior (texto consolidado del Digesto de la Ciudad).
+// Resume la Ley 2936 de Publicidad Exterior (texto actualizado publicado por la Ciudad, con las
+// modificaciones de las Leyes 6513 y 6616).
 // No está en el menú: se llega desde las páginas de cartelería y desde las preguntas frecuentes.
 import { ArrowLeft, ArrowRight } from "lucide-react"
 import { Link } from "react-router-dom"
@@ -13,7 +14,7 @@ const PATH = "/guias/permisos-carteles-caba"
 const TITLE = "Permisos para carteles en CABA"
 const HERO = "https://res.cloudinary.com/uxddjova/image/upload/v1795740199/carteleria-frente-acm-rojo-lepore-cartel-bandera-1um3al.webp"
 const LAW_URL =
-  "https://digesto.buenosaires.gob.ar/documento/download/Ley%20Ciudad-2936__0b23d615109dd5cb6aa2835f503c2e393c2e8b11.pdf"
+  "https://buenosaires.gob.ar/sites/default/files/2026-07/Ley%202936-2008.pdf"
 const BO_URL = "https://boletinoficial.buenosaires.gob.ar/normativaba/norma/123093"
 
 const cld = (url: string, width: number) =>
@@ -45,12 +46,12 @@ const MEASURES: { type: string; rows: [string, string][] }[] = [
   {
     type: "Marquesina",
     rows: [
-      ["Dónde se permite", "Zonas comerciales (C, E, I) y algunos distritos R2all dentro de un polígono que fija la ley"],
-      ["Alto máximo", "1 m (2 m dentro del área central que delimita la ley)"],
+      ["Dónde se permite", "Zonas comerciales (C, E, I). La ley admite una excepción de hasta 1 m de alto en ciertos distritos R2a II dentro de un polígono que define"],
+      ["Alto máximo", "1 m. Hasta 2 m en zonas C, E e I dentro del polígono que fija la ley (entre Av. General Paz, Av. Cabildo, Av. Santa Fe y el Riachuelo, entre otras), con publicidad en hasta el 50% de cada cara"],
       ["Altura de instalación", "Por encima de los 3 m desde la vereda (2,50 m si hay un balcón arriba)"],
       ["Cuánto puede sobresalir", "Hasta 1 m, y nunca más allá de la línea del balcón"],
-      ["Iluminación", "Mínimo 25 lux hacia la vereda"],
-      ["Dónde no se permite", "Distritos R1, R2, APH y AE"],
+      ["Iluminación", "Mínimo 25 lux, medidos a 1 m de la línea oficial y a 1,65 m de altura"],
+      ["Dónde no se permite", "Distritos R1 y R2 (salvo la excepción anterior), APH y AE"],
     ],
   },
   {
@@ -70,11 +71,11 @@ const FAQ: FaqItem[] = [
   },
   {
     q: "¿Cuánto tarda en salir el permiso?",
-    a: "La Ley 2936 fija que la oficina tiene 20 días hábiles para revisar la documentación y pedir lo que falte, y que la resolución debe llegar en un plazo de hasta 90 días hábiles desde que el expediente está completo.",
+    a: "La Ley 2936 fija que la oficina tiene 20 días hábiles para revisar la documentación y pedir lo que falte, y que la resolución debe llegar en un plazo de hasta 60 días hábiles desde que el expediente se inicia con la documentación completa.",
   },
   {
     q: "¿Cuánto dura el permiso de una marquesina?",
-    a: "Las autorizaciones de la Ley 2936 duran cinco años desde que se otorgan, y la prórroga se pide al menos 30 días hábiles antes del vencimiento. Los carteles frontales, salientes y toldos del propio local quedan exceptuados de ese plazo general, porque están vinculados a la actividad del local.",
+    a: "Cinco años desde que se otorga. Las marquesinas sí tienen ese plazo de vigencia (a diferencia de los carteles frontales, salientes y toldos del propio local, que la ley exceptúa), y la prórroga se pide al menos 30 días hábiles antes del vencimiento.",
   },
   {
     q: "¿Qué carteles se permiten en un Área de Protección Histórica (APH)?",
@@ -197,7 +198,7 @@ export default function GuidePermisosPage() {
               <p>
                 Lo que se puede instalar depende de la zona. En las zonas comerciales se admiten carteles más grandes,
                 salientes de hasta 1 metro y marquesinas; en las zonas residenciales R1 y R2 los carteles son más chicos
-                y no se permiten marquesinas; y en las Áreas de Protección Histórica (APH) solo se admiten anuncios
+                y, salvo una excepción puntual, no se permiten marquesinas; y en las Áreas de Protección Histórica (APH) solo se admiten anuncios
                 frontales simples, que no superen el 5% de la fachada y cuenten con aprobación patrimonial. Por eso, en
                 los frentes protegidos, las letras sueltas corpóreas suelen ser la mejor solución.
               </p>
@@ -234,13 +235,13 @@ export default function GuidePermisosPage() {
                 La solicitud se presenta ante el Gobierno de la Ciudad con la documentación que pide la ley: planos y
                 fotos del frente, datos del titular, permiso del propietario del inmueble y, cuando la instalación
                 requiere permiso de obra, una póliza de seguro de responsabilidad civil que cubra el montaje, la
-                permanencia y el desmonte del cartel. Hoy los trámites de la Ciudad se hacen principalmente a distancia,
-                con la cuenta miBA.
+                permanencia y el desmonte del cartel. La ley establece que
+                la solicitud se tramita por TAD (Trámites a Distancia), la plataforma online de la Ciudad.
               </p>
               <p>
                 Según la ley, la oficina tiene 20 días hábiles para revisar la documentación y pedir lo que falte (el
-                solicitante tiene 10 días hábiles para completarla), y la resolución debe llegar en un plazo de hasta 90
-                días hábiles. En las Áreas de Protección Histórica se suma el dictamen del Consejo Asesor de Asuntos
+                solicitante tiene 15 días hábiles para completarla), y la resolución debe llegar en un plazo de hasta 60
+                días hábiles desde que el expediente se inicia con la documentación completa. En las Áreas de Protección Histórica se suma el dictamen del Consejo Asesor de Asuntos
                 Patrimoniales, que es vinculante.
               </p>
               <p>
@@ -265,19 +266,19 @@ export default function GuidePermisosPage() {
               <ul className="list-disc pl-5 space-y-2">
                 <li>
                   <a href={LAW_URL} target="_blank" rel="noopener noreferrer" className="underline decoration-[#5b761a] underline-offset-4 hover:text-[#1a1c18]">
-                    Ley 2936 de Publicidad Exterior, texto consolidado (Digesto de la Ciudad de Buenos Aires)
+                    Ley 2936 de Publicidad Exterior, texto actualizado (Gobierno de la Ciudad de Buenos Aires)
                   </a>
                 </li>
                 <li>
                   <a href={BO_URL} target="_blank" rel="noopener noreferrer" className="underline decoration-[#5b761a] underline-offset-4 hover:text-[#1a1c18]">
-                    Ley 2936 en el Boletín Oficial de la Ciudad de Buenos Aires
+                    Ley 2936 en el Boletín Oficial de la Ciudad, con notas sobre las Leyes 6513 y 6616 que la modificaron
                   </a>
                 </li>
               </ul>
-              <p className="text-sm text-[#1a1c18]/60">
+              <p className="text-sm text-[#1a1c18]/70">
                 Esta guía es un resumen informativo de la Ley 2936 y no reemplaza el asesoramiento profesional ni la
                 consulta con el Gobierno de la Ciudad. La normativa y los procedimientos pueden cambiar: confirmá los
-                requisitos vigentes para tu dirección antes de iniciar el trámite. Actualizada en diciembre de 2026.
+                requisitos vigentes para tu dirección antes de iniciar el trámite. Texto de la ley verificado el 10 de diciembre de 2026.
               </p>
             </Prose>
           </section>

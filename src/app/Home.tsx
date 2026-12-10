@@ -217,8 +217,8 @@ function HeroSlideCopy({
 
 export default function HomePage() {
   usePageMeta({
-    title: "Cartelería, Letras Corpóreas y Revestimientos ACM | Visione",
-    description: "Fabricamos letras corpóreas, marquesinas, revestimientos de fachadas en ACM y gráfica corporativa. Av. Triunvirato 3686, CABA. Instalamos en todo el país.",
+    title: "Cartelería y Revestimientos en CABA, GBA y Argentina | Visione",
+    description: "Carteles para negocios, revestimiento de fachadas en ACM y chapa, y gráfica corporativa. Fabricamos e instalamos en CABA, Gran Buenos Aires y toda la Argentina.",
     path: "/",
   });
 
@@ -352,7 +352,7 @@ export default function HomePage() {
               {/* Título principal para buscadores y lectores de pantalla. No se ve
                   (sr-only): el titular visible cambia con cada slide. */}
               <h1 className="sr-only">
-                Visione: revestimientos, cartelería y gráfica en toda Argentina.
+                Visione: cartelería, revestimientos y gráfica en CABA, Gran Buenos Aires y toda la Argentina.
               </h1>
 
               <div className="relative h-[23.5rem] sm:h-[23.75rem] lg:h-[29.75rem]">

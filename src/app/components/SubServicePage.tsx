@@ -100,6 +100,8 @@ export function Photo({ src, alt, widths, sizes, zoom }: { src: string; alt: str
       srcSet={cldSrcSet(src, widths)}
       sizes={sizes}
       alt={alt}
+      loading="eager"
+      decoding="async"
       width={widths[widths.length - 1]}
       height={Math.round((widths[widths.length - 1] * 3) / 4)}
       className={`h-full w-full object-cover${zoom ? " group-hover:scale-105 transition-transform duration-500" : ""}`}
