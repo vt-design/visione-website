@@ -35,9 +35,9 @@ const MOSAIC_TILES: PinnedProject[] = [
         id: "t1",
         title: "CONTINENTAL NEUMASHOP - PILAR, BUENOS AIRES",
         description:
-            "Desarrollamos una solución de integral de  imagen corporativa que combina revestimiento de fachada en ACM (aluminio compuesto), grandes letras corpóreas de acrilico iluminadas con leds, y totem publicitario de gran altura. El proyecto se completa con elementos de identidad visual en el interior, integrando diseño, materiales y tecnología en una propuesta de alto impacto.",
+            "Desarrollamos una solución de integral de  imagen corporativa que combina revestimiento de fachada en ACM (aluminio compuesto), grandes letras corpóreas de acrílico iluminadas con leds, y totem publicitario de gran altura. El proyecto se completa con elementos de identidad visual en el interior, integrando diseño, materiales y tecnología en una propuesta de alto impacto.",
         url: "/images/mosaic-images/proyecto-continental/continental-foto-3.webp",
-        alt: "REVESTIMIENTO - CARTELERÍA Y  CORPOREOS - GRAFICA CORPORATIVA",
+        alt: "REVESTIMIENTO - CARTELERÍA Y CORPÓREOS - GRÁFICA CORPORATIVA",
         photos: [
             // proceso
             {
@@ -153,7 +153,7 @@ const MOSAIC_TILES: PinnedProject[] = [
         id: "t3",
         title: "GRUPO GALENO - IDENTIDAD CORPORATIVA MULTISEDE",
         description:
-            "El proyecto incluye renovación de logo y la instalación en altura de letras corpóreas de gran formato realizadas en acero inoxidable con frente de acrílico e iluminación led en la Clínica TRINIDAD DE PALERMO. Se sumó en esta importante sede cartelería de ingreso con logo en acero inoxidable. En el proyecto abarcó sedes en San Isidro, Corrientes, Neuquén, Ramos Mejía, Luján, Microcentro (CABA), Belgrano y Puerto Madero con soluciones de cartelería corpórea exterior e interior desarrollada en diversos materiales como chapa o acero con frente de acrilico, y acero inoxidable pleno, con y sin iluminación led, adaptándose a las necesidades de cada espacio.",
+            "El proyecto incluye renovación de logo y la instalación en altura de letras corpóreas de gran formato realizadas en acero inoxidable con frente de acrílico e iluminación led en la Clínica TRINIDAD DE PALERMO. Se sumó en esta importante sede cartelería de ingreso con logo en acero inoxidable. En el proyecto abarcó sedes en San Isidro, Corrientes, Neuquén, Ramos Mejía, Luján, Microcentro (CABA), Belgrano y Puerto Madero con soluciones de cartelería corpórea exterior e interior desarrollada en diversos materiales como chapa o acero con frente de acrílico, y acero inoxidable pleno, con y sin iluminación led, adaptándose a las necesidades de cada espacio.",
         url: "/images/mosaic-images/proyecto-galeno/galeno-foto-9.webp",
         alt: "Galeno imagen principal",
         photos: [

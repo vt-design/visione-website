@@ -31,8 +31,8 @@ const STEPS = [
 
 export default function AboutPage() {
   usePageMeta({
-    title: "Sobre Nosotros | Visione Publicidad",
-    description: "Conocé a Visione Publicidad: cómo trabajamos, desde el primer contacto y el diseño hasta la fabricación, la instalación en obra y la garantía.",
+    title: "Sobre Nosotros: Diseño, Fabricación e Instalación | Visione",
+    description: "Conocé cómo trabajamos en Visione: consulta, presupuesto con render, fabricación propia e instalación en altura con garantía. Obras en todo el país.",
     path: "/sobre-nosotros",
   });
 
@@ -151,7 +151,7 @@ export default function AboutPage() {
               <h3 className="ff-display font-['Audiowide'] text-xs font-bold uppercase tracking-wider text-white">
                 Años de Experiencia
               </h3>
-              <p className="text-xs text-white/60">Compromiso contínuo con la calidad visual.</p>
+              <p className="text-xs text-white/60">Compromiso continuo con la calidad visual.</p>
             </div>
           </div>
         </section>

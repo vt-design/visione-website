@@ -109,8 +109,8 @@ const FILTERS = [
 
 export default function GalleryPage() {
   usePageMeta({
-    title: "Proyectos y Trabajos Realizados | Visione Publicidad",
-    description: "Galería de proyectos de cartelería, letras corpóreas, revestimientos y gráfica corporativa realizados por Visione Publicidad para empresas y locales.",
+    title: "Proyectos de Cartelería y Fachadas en ACM | Visione",
+    description: "Galería de obras: letras corpóreas, marquesinas, tótems con LED, revestimientos en ACM y vinilos para empresas y locales en CABA y todo el país.",
     path: "/proyectos",
   });
 

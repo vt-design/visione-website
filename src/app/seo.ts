@@ -1,8 +1,8 @@
 import { useEffect } from "react";
 
-// Dominio público del sitio. Cambiar acá (y en index.html, robots.txt,
-// sitemap.xml y llms.txt) cuando el dominio propio esté activo.
-export const SITE_URL = "https://euphonious-biscochitos-aa2e71.netlify.app";
+// Dominio público del sitio (también en index.html, robots.txt, sitemap.xml,
+// llms.txt, .well-known/ard.json y skills/): cambiarlo en todos a la vez.
+export const SITE_URL = "https://visione.com.ar";
 
 // Imágenes para redes: 1200x630 JPG (generadas con scripts/og-images.mjs).
 export const DEFAULT_IMAGE = "/og/visione.jpg";
@@ -18,7 +18,26 @@ export type PageMeta = {
   /** Texto alternativo de la imagen para redes. */
   imageAlt?: string;
   noindex?: boolean;
+  /** Datos estructurados propios de la página (se suman al bloque general de index.html). */
+  jsonLd?: object;
 };
+
+const PAGE_JSONLD_ID = "page-jsonld";
+
+function setPageJsonLd(json: string | null) {
+  let el = document.getElementById(PAGE_JSONLD_ID);
+  if (!json) {
+    el?.remove();
+    return;
+  }
+  if (!el) {
+    el = document.createElement("script");
+    el.id = PAGE_JSONLD_ID;
+    el.setAttribute("type", "application/ld+json");
+    document.head.appendChild(el);
+  }
+  el.textContent = json;
+}
 
 function setMeta(attr: "name" | "property", key: string, content: string) {
   let el = document.head.querySelector<HTMLMetaElement>(`meta[${attr}="${key}"]`);
@@ -66,8 +85,9 @@ export function takeServerMeta() {
 
 /** Fija título, descripción, canonical y etiquetas Open Graph/Twitter de la página. */
 export function usePageMeta(meta: PageMeta) {
-  const { title, description, path, image, imageAlt, noindex } = meta;
+  const { title, description, path, image, imageAlt, noindex, jsonLd } = meta;
   if (typeof document === "undefined") serverMeta = meta;
+  const jsonLdText = jsonLd ? JSON.stringify(jsonLd) : null;
 
   useEffect(() => {
     const url = path !== undefined ? SITE_URL + path : null;
@@ -89,5 +109,6 @@ export function usePageMeta(meta: PageMeta) {
     setMeta("name", "twitter:description", description);
     setMeta("name", "twitter:image", imageUrl);
     setMeta("name", "twitter:image:alt", alt);
-  }, [title, description, path, image, imageAlt, noindex]);
+    setPageJsonLd(jsonLdText);
+  }, [title, description, path, image, imageAlt, noindex, jsonLdText]);
 }

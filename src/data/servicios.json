@@ -2,14 +2,14 @@
   "carteleria": {
     "title": "Cartelería y Corpóreos",
     "subtitle": "Diseño, materiales e iluminación para darle identidad a cada espacio.",
-    "seoTitle": "Cartelería y Letras Corpóreas en CABA | Visione Publicidad",
-    "seoDescription": "Fabricamos letras corpóreas, marquesinas, carteles salientes y tótems con iluminación LED. Diseño, fabricación e instalación en CABA y todo el país.",
+    "seoTitle": "Letras Corpóreas, Marquesinas y Tótems LED en CABA | Visione",
+    "seoDescription": "Fabricamos letras corpóreas, marquesinas, carteles salientes y tótems en acrílico, chapa y acero inoxidable, con iluminación LED. Diseño e instalación.",
     "heroImg": "/images/soluciones/carteleria/carteleria-foto-principal.webp",
     "heroFocus": "35% center",
     "features": [
       {
-        "title": "LETRAS Y LOGOS CORPOREOS",
-        "description": "Fabricamos letras y logos a medida, adaptados a las necesidades de cada proyecto. Trabajamos con diferentes materiales y combinaciones: Acrílico, acrilico termoformado. Cuerpo de chapa con frente de acrílico. Chapa pintada. Acero inoxidable, más combinaciones. Disponibles en distintas terminaciones y con opciones de iluminación LED para aplicaciones interiores y exteriores.",
+        "title": "LETRAS Y LOGOS CORPÓREOS",
+        "description": "Fabricamos letras y logos a medida, adaptados a las necesidades de cada proyecto. Trabajamos con diferentes materiales y combinaciones: Acrílico, acrílico termoformado. Cuerpo de chapa con frente de acrílico. Chapa pintada. Acero inoxidable, más combinaciones. Disponibles en distintas terminaciones y con opciones de iluminación LED para aplicaciones interiores y exteriores.",
         "image": "/images/soluciones/carteleria/carteleria-letras1.webp",
         "images": [
           "/images/soluciones/carteleria/carteleria-letras1.webp",
@@ -61,8 +61,8 @@
   "grafica": {
     "title": "Gráfica Corporativa & Vinilos",
     "subtitle": "Soluciones de impresión digital de alta fidelidad, vinilos decorativos y rotulación de vehículos.",
-    "seoTitle": "Gráfica Corporativa y Vinilos | Visione Publicidad",
-    "seoDescription": "Impresión digital de alta calidad, vinilos decorativos, rotulación de vehículos y gráfica corporativa para empresas y locales. Pedí tu presupuesto.",
+    "seoTitle": "Vinilos, Rotulación de Vehículos y Gráfica | Visione",
+    "seoDescription": "Impresión de gran formato, vinilos decorativos y esmerilados, y rotulación de flotas y vehículos para empresas y locales. Pedí tu presupuesto.",
     "heroImg": "/images/soluciones/grafica/grafica-foto-principal.webp",
     "features": [
       {
@@ -102,8 +102,8 @@
   "revestimientos": {
     "title": "Revestimientos",
     "subtitle": "Transformamos frentes y edificios con revestimientos que combinan diseño, volumen y personalidad. Plegados, calados y diferentes formas crean superficies únicas que renuevan la imagen arquitectónica.",
-    "seoTitle": "Revestimientos de Frentes en ACM | Visione Publicidad",
-    "seoDescription": "Revestimientos de frentes y edificios en aluminio compuesto (ACM) y chapa plegada o calada. Renová la imagen de tu local o empresa con Visione.",
+    "seoTitle": "Revestimiento de Fachadas en ACM y Chapa | Visione",
+    "seoDescription": "Revestimos frentes y edificios con aluminio compuesto (ACM) y chapa galvanizada plegada o calada. Diseño, fabricación e instalación en todo el país.",
     "heroImg": "/images/soluciones/revestimientos/revestimientos-foto-principal.webp",
     "features": [
       {
@@ -119,14 +119,14 @@
         "tag": "FACHADAS ACM"
       },
       {
-        "title": "Chapa galuanizada",
+        "title": "Chapa galvanizada",
         "description": "La chapa galvanizada combina resistencia y versatilidad, permitiendo desarrollar piezas planas, plegadas, moldeadas y caladas. Sus posibilidades de diseño la convierten en una excelente opción para crear revestimientos, formas y detalles con identidad propia.",
         "image": "/images/soluciones/revestimientos/foto-chapa-2.webp",
         "images": [
           "/images/soluciones/revestimientos/foto-chapa-1.webp",
           "/images/soluciones/revestimientos/foto-chapa-2.webp"
         ],
-        "tag": "CHAPA GALUANIZADA"
+        "tag": "CHAPA GALVANIZADA"
       }
     ]
   }

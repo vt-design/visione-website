@@ -11,10 +11,13 @@ Allow: /
 User-agent: ClaudeBot
 Allow: /
 
+User-agent: Claude-SearchBot
+Allow: /
+
 User-agent: PerplexityBot
 Allow: /
 
 User-agent: Google-Extended
 Allow: /
 
-Sitemap: https://euphonious-biscochitos-aa2e71.netlify.app/sitemap.xml
+Sitemap: https://visione.com.ar/sitemap.xml

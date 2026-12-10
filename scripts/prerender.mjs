@@ -22,6 +22,7 @@ const ROUTES = [
 
 const template = fs.readFileSync(path.join(dist, "index.html"), "utf8");
 
+const scriptJson = (data) => JSON.stringify(data).replace(/</g, "\\u003c");
 const escapeAttr = (v) => String(v).replace(/&/g, "&amp;").replace(/"/g, "&quot;").replace(/</g, "&lt;");
 const escapeText = (v) => String(v).replace(/&/g, "&amp;").replace(/</g, "&lt;");
 
@@ -61,6 +62,10 @@ function applyMeta(html, meta, site) {
     html = html.replace(/\s*<link rel="alternate" hreflang="[^"]*" href="[^"]*">/g, "");
     html = setTag(html, /\s*<meta property="og:url" content="[^"]*" \/>/, "");
   }
+  if (meta.jsonLd) {
+    // Mismo id que usa usePageMeta en el navegador, para que lo reemplace al hidratar.
+    html = html.replace("</head>", `  <script type="application/ld+json" id="page-jsonld">${scriptJson(meta.jsonLd)}</script>\n</head>`);
+  }
   if (meta.noindex) {
     html = html.replace("</title>", `</title>\n  <meta name="robots" content="noindex, follow" />`);
   }
@@ -94,7 +99,6 @@ async function loadGallery() {
   return null;
 }
 
-const scriptJson = (data) => JSON.stringify(data).replace(/</g, "\\u003c");
 
 async function writeRoute(route, file) {
   let gallery = null;
@@ -107,6 +111,15 @@ async function writeRoute(route, file) {
   delete globalThis.__GALLERY__;
   let page = setTag(template, /<div id="root"><\/div>/, `<div id="root">${html}</div>`);
   page = applyMeta(page, meta, site);
+  if (route === "/") {
+    // Primera foto del hero (HERO_SLIDES[0] en Home.tsx, con el mismo srcset): pedirla
+    // antes de leer el resto del HTML, porque es el elemento más grande de la pantalla.
+    page = page.replace(
+      "</title>",
+      `</title>
+  <link rel="preload" as="image" href="/images/imagen-hero-1-uca.webp" imagesrcset="/images/imagen-hero-1-uca-800w.webp 800w, /images/imagen-hero-1-uca.webp 1600w" imagesizes="100vw" fetchpriority="high" />`,
+    );
+  }
   if (route === "/proyectos") {
     // La galería pide sus imágenes a la función de Netlify: se adelanta ese pedido
     // (misma URL que el primer fetch de GalleryPage) y la conexión a Cloudinary.

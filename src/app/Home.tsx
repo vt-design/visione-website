@@ -103,7 +103,7 @@ const SERVICE_CARDS = [
     num: "02",
     title: "CARTELERÍA Y LETRAS CORPOREAS",
     desc: "Diseñamos y producimos carteles y letras con y sin iluminación para destacar cada marca.",
-    tags: "ACM · ACRILICO · CHAPA · ACERO · LED",
+    tags: "ACM · ACRÍLICO · CHAPA · ACERO · LED",
     photo: "/images/imagen-servicio-carteleria.webp",
     page: "/soluciones/carteleria",
   },
@@ -166,7 +166,8 @@ function HeroSlideCopy({
       }`}
     >
       <div className="h-[11rem] sm:h-[12rem] lg:h-[18rem] flex items-center">
-        <h1 className="ff-display text-[clamp(2rem,9.5vw,4.5rem)] font-bold tracking-tight text-white uppercase leading-[1.05] font-audiowide">
+        {/* El titular cambia con cada slide: no es el <h1> (ese es fijo, arriba del carrusel). */}
+        <p className="ff-display text-[clamp(2rem,9.5vw,3.4rem)] sm:text-[clamp(1.4rem,6vw,4.5rem)] font-bold tracking-tight text-white uppercase leading-[1.05] font-audiowide">
           {slide.titleLines.map((line, lineIndex) => (
             <span key={lineIndex} className="block whitespace-nowrap">
               {line.map((segment, segmentIndex) => (
@@ -177,9 +178,11 @@ function HeroSlideCopy({
                   {segment.text}
                 </span>
               ))}
+              {/* Espacio real entre renglones, para que el texto no quede pegado ("MÁS DE25 AÑOS"). */}
+              {" "}
             </span>
           ))}
-        </h1>
+        </p>
       </div>
       <div className="h-[4.5rem] sm:h-[3.5rem]">
         <p className="text-base sm:text-xl text-white/90 leading-relaxed font-light max-w-2xl">
@@ -204,8 +207,8 @@ function HeroSlideCopy({
 
 export default function HomePage() {
   usePageMeta({
-    title: "Visione Publicidad | Cartelería y Revestimientos en CABA",
-    description: "Fabricamos cartelería, letras corpóreas, marquesinas, revestimientos y gráfica corporativa en CABA. Diseño, fabricación e instalación en todo el país.",
+    title: "Cartelería, Letras Corpóreas y Revestimientos ACM | Visione",
+    description: "Fabricamos letras corpóreas, marquesinas, revestimientos de fachadas en ACM y gráfica corporativa. Av. Triunvirato 3686, CABA. Instalamos en todo el país.",
     path: "/",
   });
 
@@ -335,6 +338,12 @@ export default function HomePage() {
               { /*<span className="inline-block px-3.5 py-1.5 bg-[#a5cd38]/20 border border-[#a5cd38]/50 text-[#a5cd38] text-xs font-mono font-bold tracking-widest uppercase rounded">
                 FABRICANTE INDUSTRIAL EN BUENOS AIRES
               </span> */}
+
+              {/* Título principal para buscadores y lectores de pantalla. No se ve
+                  (sr-only): el titular visible cambia con cada slide. */}
+              <h1 className="sr-only">
+                Visione: revestimientos, cartelería y gráfica en todo Argentina.
+              </h1>
 
               <div className="relative h-[23.5rem] sm:h-[23.75rem] lg:h-[29.75rem]">
                 <div

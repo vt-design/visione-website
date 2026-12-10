@@ -38,7 +38,7 @@ function PlatformLogo({ brand }: { brand: "instagram" | "facebook" | "wetransfer
 export default function ContactPage() {
   usePageMeta({
     title: "Contacto y Presupuestos | Visione Publicidad",
-    description: "Pedí tu presupuesto de cartelería, revestimientos o gráfica. Escribinos por WhatsApp o visitanos en Av. Triunvirato 3686, CABA. Lunes a viernes 10 a 17 hs.",
+    description: "Pedí tu presupuesto por WhatsApp o visitanos en Av. Triunvirato 3686, CABA. Cartelería, revestimientos y gráfica. Lunes a viernes de 10 a 17 hs.",
     path: "/contacto",
   });
 

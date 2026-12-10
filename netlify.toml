@@ -9,3 +9,30 @@
 # Cada ruta se prerenderiza a su propio HTML (scripts/prerender.mjs), así que no
 # hace falta redirigir todo a index.html: las rutas inexistentes reciben
 # dist/404.html con estado 404.
+
+# Encabezados de seguridad para todas las respuestas (HSTS ya lo agrega Netlify).
+[[headers]]
+  for = "/*"
+  [headers.values]
+    X-Content-Type-Options = "nosniff"
+    X-Frame-Options = "SAMEORIGIN"
+    Referrer-Policy = "strict-origin-when-cross-origin"
+    Permissions-Policy = "camera=(), microphone=(), geolocation=(), interest-cohort=()"
+
+# Los archivos de /assets llevan un hash en el nombre: se pueden guardar para siempre.
+[[headers]]
+  for = "/assets/*"
+  [headers.values]
+    Cache-Control = "public, max-age=31536000, immutable"
+
+# Imágenes y fuentes NO llevan hash (si se reemplaza un archivo conserva el nombre),
+# así que se guardan un día y después se revalidan en segundo plano.
+[[headers]]
+  for = "/images/*"
+  [headers.values]
+    Cache-Control = "public, max-age=86400, stale-while-revalidate=604800"
+
+[[headers]]
+  for = "/fonts/*"
+  [headers.values]
+    Cache-Control = "public, max-age=86400, stale-while-revalidate=604800"

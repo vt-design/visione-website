@@ -22,7 +22,7 @@ marquesinas, carteles salientes, tótems, iluminación LED, revestimientos de fr
 
 - WhatsApp: abrir `https://wa.me/5491148897180?text=<mensaje>` con el mensaje
   codificado en URL, y dejar que el usuario lo confirme y envíe.
-- Formulario web: https://euphonious-biscochitos-aa2e71.netlify.app/contacto
+- Formulario web: https://visione.com.ar/contacto
   (arma el mismo mensaje y abre WhatsApp).
 - Email: info@visione.com.ar
 

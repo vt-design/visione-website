@@ -34,7 +34,7 @@ export function Footer() {
             </li>
             <li>
               <Link to="/soluciones/carteleria" onClick={handleNav} className="cursor-pointer text-start hover:text-[#a5cd38] transition-colors">
-                Cartelería y Corporeos
+                Cartelería y Corpóreos
               </Link>
             </li>
             <li>
@@ -96,6 +96,14 @@ export function Footer() {
               className="inline-flex items-center gap-2 text-sm text-[#a5cd38] hover:text-white transition-colors font-semibold"
             >
               <span>+54 9 11 4889 7180 (WhatsApp)</span>
+            </a>
+          </div>
+          <div className="flex gap-4 pt-1 text-sm text-white/70">
+            <a href="https://www.instagram.com/visione.publicidad/" target="_blank" rel="noopener noreferrer me" className="hover:text-[#a5cd38] transition-colors">
+              Instagram
+            </a>
+            <a href="https://www.facebook.com/VisionePublicidad" target="_blank" rel="noopener noreferrer me" className="hover:text-[#a5cd38] transition-colors">
+              Facebook
             </a>
           </div>
         </div>

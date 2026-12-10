@@ -5,7 +5,7 @@ import { ArrowLeft, ArrowRight } from "lucide-react"
 import { Link, useParams } from "react-router-dom"
 import NotFoundPage from "../NotFoundPage"
 import { LazyImg, usePreloadImages } from "./LazyImg"
-import { usePageMeta } from "../seo"
+import { SITE_URL, usePageMeta } from "../seo"
 import servicePageData from "@/data/servicios.json"
 
 type PhotoCarouselProps = {
@@ -121,6 +121,33 @@ export function ServicePage() {
   return <ServicePageContent servicio={servicio} data={data} />
 }
 
+// Service + BreadcrumbList de cada solución; el proveedor es el LocalBusiness de index.html.
+function serviceJsonLd(servicio: string, title: string, description: string) {
+  const url = `${SITE_URL}/soluciones/${servicio}`
+  return {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Service",
+        "@id": `${url}#service`,
+        name: title,
+        description,
+        url,
+        image: `${SITE_URL}/og/${servicio}.jpg`,
+        provider: { "@id": `${SITE_URL}/#empresa` },
+        areaServed: { "@type": "Country", name: "Argentina" },
+      },
+      {
+        "@type": "BreadcrumbList",
+        itemListElement: [
+          { "@type": "ListItem", position: 1, name: "Inicio", item: `${SITE_URL}/` },
+          { "@type": "ListItem", position: 2, name: title, item: url },
+        ],
+      },
+    ],
+  }
+}
+
 function ServicePageContent({
   servicio,
   data,
@@ -135,6 +162,7 @@ function ServicePageContent({
     path: `/soluciones/${servicio}`,
     image: `/og/${servicio}.jpg`, // ver scripts/og-images.mjs
     imageAlt: title,
+    jsonLd: serviceJsonLd(servicio, title, seoDescription),
   })
   const serviceImages = Array.from(
     new Set([heroImg, ...features.map((feature) => feature.image)]),

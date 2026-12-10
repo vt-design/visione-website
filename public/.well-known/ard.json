@@ -1,10 +1,10 @@
 {
   "entries": [
     {
-      "identifier": "urn:air:euphonious-biscochitos-aa2e71.netlify.app:skills:pedir-presupuesto",
+      "identifier": "urn:air:visione.com.ar:skills:pedir-presupuesto",
       "displayName": "Pedir presupuesto a Visione Publicidad",
       "type": "application/agent-skills+md",
-      "url": "https://euphonious-biscochitos-aa2e71.netlify.app/skills/pedir-presupuesto/SKILL.md",
+      "url": "https://visione.com.ar/skills/pedir-presupuesto/SKILL.md",
       "description": "Skill para agentes: qué datos reunir y cómo enviar una consulta de presupuesto de cartelería, letras corpóreas, marquesinas, revestimientos de frentes o gráfica corporativa a Visione Publicidad (CABA, Argentina).",
       "tags": ["cartelería", "letras corpóreas", "revestimientos", "gráfica corporativa", "presupuesto", "Buenos Aires"],
       "representativeQueries": [
