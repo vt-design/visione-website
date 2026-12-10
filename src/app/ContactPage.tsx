@@ -2,7 +2,7 @@ import React, { useState } from "react";
 import { Navbar } from "./components/Navbar";
 import { Footer } from "./components/Footer";
 import { Button } from "./components/ui/button";
-import { usePageMeta } from "./seo";
+import { pageJsonLd, usePageMeta } from "./seo";
 import { LazyMap } from "./components/LazyMap";
 import { buildWhatsAppQuoteUrl } from "./contacto";
 import {
@@ -40,6 +40,7 @@ export default function ContactPage() {
     title: "Contacto y Presupuestos | Visione Publicidad",
     description: "Pedí tu presupuesto por WhatsApp o visitanos en Av. Triunvirato 3686, CABA. Cartelería, revestimientos y gráfica. Lunes a viernes de 10 a 17 hs.",
     path: "/contacto",
+    jsonLd: pageJsonLd("ContactPage", "/contacto", "Contacto y Presupuestos", "Pedí tu presupuesto por WhatsApp o visitanos en Av. Triunvirato 3686, CABA. Cartelería, revestimientos y gráfica. Lunes a viernes de 10 a 17 hs."),
   });
 
   const [nombre, setNombre] = useState("");
@@ -49,10 +50,21 @@ export default function ContactPage() {
   const [iluminado, setIluminado] = useState("no");
   const [submitted, setSubmitted] = useState(false);
 
-  const handleWhatsApp = (e: React.FormEvent) => {
+  const handleWhatsApp = (e: React.FormEvent<HTMLFormElement>) => {
     e.preventDefault();
-    if (!nombre.trim()) return;
-    window.open(buildWhatsAppQuoteUrl({ nombre, ubicacion, servicio, iluminado, consulta }), "_blank");
+    // Se leen los valores del formulario (no sólo del estado): así también funciona
+    // cuando lo completa un agente de IA a través de WebMCP.
+    const form = new FormData(e.currentTarget);
+    const field = (name: string, fallback: string) => String(form.get(name) ?? fallback);
+    const datos = {
+      nombre: field("nombre", nombre),
+      ubicacion: field("ubicacion", ubicacion),
+      servicio: field("servicio", servicio),
+      iluminado: field("iluminado", iluminado),
+      consulta: field("consulta", consulta),
+    };
+    if (!datos.nombre.trim()) return;
+    window.open(buildWhatsAppQuoteUrl(datos), "_blank");
     setSubmitted(true);
     setTimeout(() => setSubmitted(false), 4000);
   };
@@ -89,7 +101,16 @@ export default function ContactPage() {
                 </p>
               </div>
 
-              <form onSubmit={handleWhatsApp} className="space-y-5">
+              <form
+                onSubmit={handleWhatsApp}
+                className="space-y-5"
+                // WebMCP declarativo: los agentes de IA pueden usar este formulario como herramienta.
+                {...{
+                  toolname: "pedir_presupuesto_whatsapp",
+                  tooldescription:
+                    "Prepara un pedido de presupuesto para Visione Publicidad (cartelería, letras corpóreas, revestimientos o gráfica) y lo abre en WhatsApp para que el usuario lo envíe.",
+                }}
+              >
                 <div className="grid grid-cols-1 md:grid-cols-2 gap-5">
                   <div className="space-y-1.5">
                     <label htmlFor="contacto-nombre" className="text-[11px] font-mono font-bold uppercase text-[#1a1c18]/80">
@@ -97,6 +118,8 @@ export default function ContactPage() {
                     </label>
                     <input
                       id="contacto-nombre"
+                      name="nombre"
+                      {...{ toolparamdescription: "Nombre y apellido de quien pide el presupuesto." }}
                       type="text"
                       required
                       placeholder="Ej: Martín Rodríguez"
@@ -112,6 +135,8 @@ export default function ContactPage() {
                     </label>
                     <input
                       id="contacto-ubicacion"
+                      name="ubicacion"
+                      {...{ toolparamdescription: "Dirección o zona donde se hará el trabajo." }}
                       type="text"
                       required
                       placeholder="Ej: Av. Córdoba, 1600"
@@ -129,6 +154,8 @@ export default function ContactPage() {
                     </label>
                     <select
                       id="contacto-servicio"
+                      name="servicio"
+                      {...{ toolparamdescription: "Servicio: Revestimientos, Cartelería y Corpóreos, Gráfica corporativa o Proyecto Integral." }}
                       value={servicio}
                       required
                       onChange={(e) => setServicio(e.target.value)}
@@ -147,6 +174,8 @@ export default function ContactPage() {
                     </label>
                     <select
                       id="contacto-iluminacion"
+                      name="iluminado"
+                      {...{ toolparamdescription: 'Si el cartel lleva iluminación: "si" o "no".' }}
                       value={iluminado}
                       onChange={(e) => setIluminado(e.target.value)}
                       className="w-full px-4 py-2.5 bg-[#F8F9FA] border border-black/15 rounded-xs text-sm focus:outline-none focus:border-primary transition-colors cursor-pointer"
@@ -180,6 +209,8 @@ export default function ContactPage() {
                   </label>
                   <textarea
                       id="contacto-consulta"
+                      name="consulta"
+                      {...{ toolparamdescription: "Medidas, materiales y otros detalles del trabajo." }}
                     rows={3}
                     placeholder="Contanos sobre la ubicación o especificaciones del trabajo..."
                     value={consulta}

@@ -3,7 +3,7 @@ import { Navbar } from "./components/Navbar";
 import { Footer } from "./components/Footer";
 import { LazyMap } from "./components/LazyMap";
 import { BeforeAfterSection } from "./components/BeforeAfterSection";
-import { usePageMeta } from "./seo";
+import { pageJsonLd, usePageMeta } from "./seo";
 
 
 const STEPS = [
@@ -34,6 +34,7 @@ export default function AboutPage() {
     title: "Sobre Nosotros: Diseño, Fabricación e Instalación | Visione",
     description: "Conocé cómo trabajamos en Visione: consulta, presupuesto con render, fabricación propia e instalación en altura con garantía. Obras en todo el país.",
     path: "/sobre-nosotros",
+    jsonLd: pageJsonLd("AboutPage", "/sobre-nosotros", "Sobre Nosotros", "Conocé cómo trabajamos en Visione: consulta, presupuesto con render, fabricación propia e instalación en altura con garantía. Obras en todo el país."),
   });
 
 
@@ -46,9 +47,11 @@ export default function AboutPage() {
         {/* COMPACT HERO HEADER SECTION */}
         <section className="relative pt-28 pb-10 bg-[#1a1c18] text-white border-b border-white/10">
           <div className="max-w-7xl mx-auto px-6 md:px-12 space-y-3">
-            <h1 className="ff-display font-['Audiowide'] text-3xl sm:text-5xl font-bold tracking-tight text-white uppercase leading-tight max-w-4xl">
+            {/* Título para buscadores y lectores de pantalla (no se ve); el titular visible es el <p>. */}
+            <h1 className="sr-only">Sobre Visione Publicidad: diseño, fabricación e instalación de cartelería y revestimientos</h1>
+            <p className="ff-display font-['Audiowide'] text-3xl sm:text-5xl font-bold tracking-tight text-white uppercase leading-tight max-w-4xl">
               Sobre Nosotros
-            </h1>
+            </p>
             <p className="text-sm md:text-base text-white/80 max-w-2xl font-light leading-relaxed">
               Somos especialistas en transformar materiales en identidad visual. Combinamos diseño, tecnología y oficio para crear marcas que perduran.
             </p>

@@ -101,6 +101,7 @@ function heroSrcSet(src: string) {
 type ServiceData = {
   title: string
   subtitle: string
+  seoH1: string // título real (h1) para buscadores; no se ve
   seoTitle: string
   seoDescription: string
   heroImg: string
@@ -155,7 +156,7 @@ function ServicePageContent({
   servicio: string
   data: ServiceData
 }) {
-  const { title, subtitle, heroImg, heroFocus, features, seoTitle, seoDescription } = data
+  const { title, subtitle, seoH1, heroImg, heroFocus, features, seoTitle, seoDescription } = data
   usePageMeta({
     title: seoTitle,
     description: seoDescription,
@@ -188,9 +189,11 @@ function ServicePageContent({
           {/* <div className="absolute inset-0 bg-gradient-to-t from-[#1a1c18] via-[#1a1c18]/40 to-[#1a1c18]/70" /> */}
 
           <div className="relative z-10 max-w-5xl mx-auto px-6 md:px-12 text-center text-white space-y-6">
-            <h1 className="ff-display font-['Audiowide'] text-4xl sm:text-6xl md:text-7xl font-bold tracking-tight text-white uppercase leading-tight">
+            {/* Título para buscadores y lectores de pantalla (no se ve); el titular visible es el <p>. */}
+            <h1 className="sr-only">{seoH1}</h1>
+            <p className="ff-display font-['Audiowide'] text-4xl sm:text-6xl md:text-7xl font-bold tracking-tight text-white uppercase leading-tight">
               {title}
-            </h1>
+            </p>
             <p className="text-lg md:text-2xl text-white/80 max-w-3xl mx-auto font-light leading-relaxed">
               {subtitle}
             </p>

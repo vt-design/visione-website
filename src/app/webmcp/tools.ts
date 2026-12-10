@@ -113,7 +113,13 @@ export function createTools(navigate: (path: string) => void): WebMcpTool[] {
         .join("; ")}.`,
       inputSchema: {
         type: "object",
-        properties: { path: { type: "string", enum: Object.keys(PAGES) } },
+        properties: {
+          path: {
+            type: "string",
+            enum: Object.keys(PAGES),
+            description: "Ruta de la página a abrir, por ejemplo \"/contacto\" o \"/soluciones/carteleria\".",
+          },
+        },
         required: ["path"],
       },
       async execute({ path }) {

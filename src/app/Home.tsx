@@ -20,11 +20,13 @@ type HeroSlide = {
   subtitle: string;
   align?: "left" | "right";
   focus?: string; // object-position de la imagen
+  alt: string; // descripción de la foto (no el titular)
 };
 
 const HERO_SLIDES: HeroSlide[] = [
   {
     image: "/images/imagen-hero-1-uca.webp",
+    alt: "Letras corpóreas UCA en el edificio de la Universidad Católica Argentina, trabajo de Visione Publicidad",
     // En celulares el logo UCA queda contra el borde derecho: correr el recorte hacia él.
     focus: "78% center",
     title: "MÁS DE 25 AÑOS DE EXPERIENCIA",
@@ -38,6 +40,7 @@ const HERO_SLIDES: HeroSlide[] = [
   },
   {
     image: "/images/imagen-hero-2-ivess.webp",
+    alt: "Logo corpóreo de IVESS en la fachada de una planta industrial, trabajo de Visione Publicidad",
     // El cartel está a la izquierda de la foto: el texto va del lado derecho.
     align: "right",
     // En pantallas angostas el recorte centrado corta el logo: lo corremos hacia la izquierda.
@@ -53,6 +56,7 @@ const HERO_SLIDES: HeroSlide[] = [
   },
   {
     image: "/images/imagen-hero-3-continental.webp",
+    alt: "Letras corpóreas amarillas de Continental sobre un frente revestido en ACM, trabajo de Visione Publicidad",
     title: "UNA MARCA, LA MISMA CALIDAD EN CADA PUNTO DEL PAÍS",
     titleLines: [
       [{ text: "UNA MARCA," }],
@@ -65,29 +69,29 @@ const HERO_SLIDES: HeroSlide[] = [
 ];
 
 const CLIENT_LOGOS = [
-  { name: "ADIDAS", src: "/images/imagenes-clientes/logo-adidas.png" },
-  { name: "BAYER S.A.", src: "/images/imagenes-clientes/logo-bayer.png" },
-  { name: "MERCEDES BENZ", src: "/images/imagenes-clientes/logo-mercedes-benz.png" },
-  { name: "BRIDGESTONE", src: "/images/imagenes-clientes/logo-bridgestone.png" },
-  { name: "GALENO", src: "/images/imagenes-clientes/logo-galeno.webp" },
-  { name: "RENAULT", src: "/images/imagenes-clientes/logo-renault.png" },
-  { name: "ROYAL ENFIELD", src: "/images/imagenes-clientes/logo-royal-enfield.webp" },
-  { name: "MARKOVA", src: "/images/imagenes-clientes/logo-markova.svg" },
-  { name: "ICBC", src: "/images/imagenes-clientes/logo-icbc.svg" },
-  { name: "LEVIS", src: "/images/imagenes-clientes/logo-levis.svg" },
-  { name: "SAO", src: "/images/imagenes-clientes/sao-logo.svg" },
-  { name: "MONTAGNE", src: "/images/imagenes-clientes/montagne-logo.svg" },
+  { name: "ADIDAS", src: "/images/imagenes-clientes/logo-adidas.png", width: 256, height: 256 },
+  { name: "BAYER S.A.", src: "/images/imagenes-clientes/logo-bayer.png", width: 256, height: 256 },
+  { name: "MERCEDES BENZ", src: "/images/imagenes-clientes/logo-mercedes-benz.png", width: 256, height: 256 },
+  { name: "BRIDGESTONE", src: "/images/imagenes-clientes/logo-bridgestone.png", width: 256, height: 256 },
+  { name: "GALENO", src: "/images/imagenes-clientes/logo-galeno.webp", width: 218, height: 51 },
+  { name: "RENAULT", src: "/images/imagenes-clientes/logo-renault.png", width: 308, height: 270 },
+  { name: "ROYAL ENFIELD", src: "/images/imagenes-clientes/logo-royal-enfield.webp", width: 992, height: 177 },
+  { name: "MARKOVA", src: "/images/imagenes-clientes/logo-markova.svg", width: 150, height: 21 },
+  { name: "ICBC", src: "/images/imagenes-clientes/logo-icbc.svg", width: 103, height: 39 },
+  { name: "LEVIS", src: "/images/imagenes-clientes/logo-levis.svg", width: 77, height: 32 },
+  { name: "SAO", src: "/images/imagenes-clientes/sao-logo.svg", width: 100, height: 68 },
+  { name: "MONTAGNE", src: "/images/imagenes-clientes/montagne-logo.svg", width: 320, height: 137 },
   
   // logos nuevos
-  { name: "AEROLINEAS ARGENTINAS", src: "/images/imagenes-clientes/logo-aerolineas-argentinas.svg" },
+  { name: "AEROLINEAS ARGENTINAS", src: "/images/imagenes-clientes/logo-aerolineas-argentinas.svg", width: 550, height: 138 },
   { name: "ANDREANI", src: "/images/imagenes-clientes/logo-andreani.svg" },
-  { name: "BAIC", src: "/images/imagenes-clientes/logo-baic.png" },
-  { name: "CONTINENTAL", src: "/images/imagenes-clientes/logo-continental.svg" },
-  { name: "HONDA", src: "/images/imagenes-clientes/logo-honda.png" },
-  { name: "KAWASAKI", src: "/images/imagenes-clientes/logo-kawasaki.png" },
-  { name: "MADIFE", src: "/images/imagenes-clientes/logo-medife.svg" },
-  { name: "MEGATLON", src: "/images/imagenes-clientes/logo-megatlon.svg" },
-  { name: "PATAGONIA FLOORING", src: "/images/imagenes-clientes/logo-patagonia-flooring.png" },
+  { name: "BAIC", src: "/images/imagenes-clientes/logo-baic.png", width: 256, height: 256 },
+  { name: "CONTINENTAL", src: "/images/imagenes-clientes/logo-continental.svg", width: 3768, height: 2220 },
+  { name: "HONDA", src: "/images/imagenes-clientes/logo-honda.png", width: 256, height: 256 },
+  { name: "KAWASAKI", src: "/images/imagenes-clientes/logo-kawasaki.png", width: 256, height: 256 },
+  { name: "MADIFE", src: "/images/imagenes-clientes/logo-medife.svg", width: 100, height: 37 },
+  { name: "MEGATLON", src: "/images/imagenes-clientes/logo-megatlon.svg", width: 200, height: 50 },
+  { name: "PATAGONIA FLOORING", src: "/images/imagenes-clientes/logo-patagonia-flooring.png", width: 1341, height: 139 },
 ];
 
 const SERVICE_CARDS = [
@@ -97,6 +101,8 @@ const SERVICE_CARDS = [
     desc: "Renovamos fachadas con soluciones de revestimiento que combinan diseño, calidad y durabilidad.",
     tags: "ACM · CHAPA · PLEGADOS · CALADOS",
     photo: "/images/imagen-servicio-revestimiento.webp",
+    width: 1024,
+    height: 1024,
     page: "/soluciones/revestimientos",
   },
   {
@@ -105,6 +111,8 @@ const SERVICE_CARDS = [
     desc: "Diseñamos y producimos carteles y letras con y sin iluminación para destacar cada marca.",
     tags: "ACM · ACRÍLICO · CHAPA · ACERO · LED",
     photo: "/images/imagen-servicio-carteleria.webp",
+    width: 768,
+    height: 633,
     page: "/soluciones/carteleria",
   },
   {
@@ -113,6 +121,8 @@ const SERVICE_CARDS = [
     desc: "Soluciones gráficas para comunicar la identidad de empresas e instituciones.",
     tags: "SEÑALETICA · VINILOS · PLOTEO ",
     photo: "/images/imagen-servicio-grafica.webp",
+    width: 1688,
+    height: 800,
     page: "/soluciones/grafica",
   },
 ];
@@ -300,7 +310,7 @@ export default function HomePage() {
               src={HERO_SLIDES[heroIndex].image}
               srcSet={heroSrcSet(HERO_SLIDES[heroIndex].image)}
               sizes="100vw"
-              alt={HERO_SLIDES[heroIndex].title}
+              alt={HERO_SLIDES[heroIndex].alt}
               {...{ fetchpriority: "high" } /* React 18: atributo en minúsculas */}
               style={{ objectPosition: HERO_SLIDES[heroIndex].focus }}
               className="absolute inset-0 w-full h-full object-cover"
@@ -312,7 +322,7 @@ export default function HomePage() {
                 src={HERO_SLIDES[incoming.idx].image}
                 srcSet={heroSrcSet(HERO_SLIDES[incoming.idx].image)}
                 sizes="100vw"
-                alt={HERO_SLIDES[incoming.idx].title}
+                alt={HERO_SLIDES[incoming.idx].alt}
                 style={{ objectPosition: HERO_SLIDES[incoming.idx].focus }}
                 className="absolute inset-0 w-full h-full object-cover hero-wipe-in"
               />
@@ -342,7 +352,7 @@ export default function HomePage() {
               {/* Título principal para buscadores y lectores de pantalla. No se ve
                   (sr-only): el titular visible cambia con cada slide. */}
               <h1 className="sr-only">
-                Visione: revestimientos, cartelería y gráfica en todo Argentina.
+                Visione: revestimientos, cartelería y gráfica en toda Argentina.
               </h1>
 
               <div className="relative h-[23.5rem] sm:h-[23.75rem] lg:h-[29.75rem]">
@@ -409,7 +419,11 @@ export default function HomePage() {
                   <img
                     src={logo.src}
                     alt={logo.name}
+                    // Tamaño real del archivo: el CSS (w-auto h-auto) decide el tamaño en pantalla.
+                    width={"width" in logo ? logo.width : undefined}
+                    height={"height" in logo ? logo.height : undefined}
                     decoding="async"
+                    {...{ fetchpriority: "low" } /* se piden ya, pero después del hero */}
                     className="max-w-[150px] max-h-[60px] w-auto h-auto object-contain"
                   />
                 </div>
@@ -446,6 +460,8 @@ export default function HomePage() {
                     <LazyImg
                       src={card.photo}
                       alt={card.title}
+                      width={card.width}
+                      height={card.height}
                       className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500"
                     />
                     <span className="absolute top-4 left-4 ff-display font-['Audiowide'] text-2xl font-bold text-white bg-black/60 backdrop-blur-md px-3 py-1 border border-white/20">

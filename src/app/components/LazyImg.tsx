@@ -31,6 +31,8 @@ export function LazyImg({
   return (
     <img
       ref={ref}
+      // Se piden todas de inmediato, pero después de las imágenes principales (hero).
+      {...{ fetchpriority: eager ? undefined : "low" } /* React 18: atributo en minúsculas */}
       {...props}
       className={fading ? `${className ?? ""} lazy-fade` : className}
       data-loaded={fading && loaded ? "" : undefined}
@@ -52,6 +54,7 @@ export function usePreloadImages(srcs: string[]) {
     for (const src of srcs) {
       const img = new Image();
       img.decoding = "async";
+      img.fetchPriority = "low";
       img.src = src;
     }
     // eslint-disable-next-line react-hooks/exhaustive-deps

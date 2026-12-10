@@ -69,6 +69,36 @@ function setCanonical(href: string | null) {
   setLink('link[rel="alternate"][hreflang="x-default"]', { rel: "alternate", hreflang: "x-default" }, href);
 }
 
+/**
+ * Datos estructurados de una página simple: el nodo de la página (WebPage,
+ * AboutPage, ContactPage, CollectionPage) y su miga de pan desde el Inicio.
+ */
+export function pageJsonLd(type: string, path: string, name: string, description: string) {
+  const url = SITE_URL + path;
+  return {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": type,
+        "@id": `${url}#webpage`,
+        url,
+        name,
+        description,
+        inLanguage: "es-AR",
+        isPartOf: { "@id": `${SITE_URL}/#website` },
+        about: { "@id": `${SITE_URL}/#empresa` },
+      },
+      {
+        "@type": "BreadcrumbList",
+        itemListElement: [
+          { "@type": "ListItem", position: 1, name: "Inicio", item: `${SITE_URL}/` },
+          { "@type": "ListItem", position: 2, name, item: url },
+        ],
+      },
+    ],
+  };
+}
+
 export function absoluteImage(image?: string) {
   const img = image ?? DEFAULT_IMAGE;
   return img.startsWith("http") ? img : SITE_URL + img;

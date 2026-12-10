@@ -1,4 +1,7 @@
 # Clean domains: redirect all paths to visione.com.ar
+# www y http van directo al dominio principal (un solo salto).
+http://www.visione.com.ar/* https://visione.com.ar/:splat 301!
+https://www.visione.com.ar/* https://visione.com.ar/:splat 301!
 https://visionepublicidad.ar/* https://visione.com.ar/:splat 301!
 https://www.visionepublicidad.ar/* https://visione.com.ar/:splat 301!
 https://visione.ar/* https://visione.com.ar/:splat 301!

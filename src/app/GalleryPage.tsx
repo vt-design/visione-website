@@ -5,7 +5,7 @@ import { Footer } from "./components/Footer";
 import { Button } from "./components/ui/button";
 import { X } from "lucide-react";
 import { motion } from "motion/react";
-import { usePageMeta } from "./seo";
+import { pageJsonLd, usePageMeta } from "./seo";
 import { LazyImg } from "./components/LazyImg";
 import { useSearchParams } from "react-router-dom";
 import { LAYOUT_COLUMNS, layoutMosaic, type Placement } from "./galleryMosaic";
@@ -112,6 +112,7 @@ export default function GalleryPage() {
     title: "Proyectos de Cartelería y Fachadas en ACM | Visione",
     description: "Galería de obras: letras corpóreas, marquesinas, tótems con LED, revestimientos en ACM y vinilos para empresas y locales en CABA y todo el país.",
     path: "/proyectos",
+    jsonLd: pageJsonLd("CollectionPage", "/proyectos", "Proyectos", "Galería de obras: letras corpóreas, marquesinas, tótems con LED, revestimientos en ACM y vinilos para empresas y locales en CABA y todo el país."),
   });
 
   // Una lista por filtro, pedida a Cloudinary con su etiqueta y paginada con
@@ -245,9 +246,11 @@ export default function GalleryPage() {
 
         <section className="relative pt-28 pb-10 bg-[#1a1c18] text-white border-b border-white/10">
           <div className="max-w-7xl mx-auto px-6 md:px-12 space-y-3">
-            <h1 className="ff-display font-['Audiowide'] text-3xl sm:text-5xl font-bold tracking-tight text-white uppercase leading-tight max-w-4xl">
+            {/* Título para buscadores y lectores de pantalla (no se ve); el titular visible es el <p>. */}
+            <h1 className="sr-only">Proyectos de cartelería y revestimientos</h1>
+            <p className="ff-display font-['Audiowide'] text-3xl sm:text-5xl font-bold tracking-tight text-white uppercase leading-tight max-w-4xl">
               Galería
-            </h1>
+            </p>
 
             <p className="text-sm md:text-base text-white/80 max-w-2xl font-light leading-relaxed">
               En esta página mostramos los resultados de nuestros trabajos.
