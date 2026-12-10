@@ -3,7 +3,8 @@
 // El contenido de cada página está en src/data/subservicios.json; las secciones
 // "options", "scale" y "projects" son opcionales y las fotos de las tarjetas también.
 import type { ReactNode } from "react"
-import { ArrowLeft, ArrowRight, Plus } from "lucide-react"
+import { ArrowLeft, ArrowRight } from "lucide-react"
+import { FaqList, SectionTitle, faqJsonLd, type FaqItem } from "./Faq"
 import { Link, useParams } from "react-router-dom"
 import { Navbar } from "./Navbar"
 import { Footer } from "./Footer"
@@ -31,10 +32,11 @@ type SubServiceData = {
   options?: ItemGroup // segunda lista, con foto arriba (iluminación, aplicaciones…)
   scale?: { title: string; text: string; image: string; imageAlt: string }
   projects?: { title: string; items: { name: string; place: string; text: string; image: string }[] }
-  faq: { q: string; a: string }[]
+  faq: FaqItem[]
+  related?: string[] // otras páginas de detalle para "Servicios relacionados"
 }
 
-const SUB_SERVICES = subServiceData as Record<string, SubServiceData>
+export const SUB_SERVICES = subServiceData as Record<string, SubServiceData>
 
 export const SERVICE_LABEL: Record<string, string> = {
   carteleria: "Cartelería y Corpóreos",
@@ -75,17 +77,10 @@ function subServiceJsonLd(slug: string, d: SubServiceData) {
         image: cld(d.heroImg, 1200),
         provider: { "@id": `${SITE_URL}/#empresa` },
         areaServed: { "@type": "Country", name: "Argentina" },
+        ...(d.related ? { isSimilarTo: d.related.map((s) => ({ "@id": `${SITE_URL}/soluciones/${s}#service` })) } : {}),
         isRelatedTo: { "@id": `${parentUrl}#service` },
       },
-      {
-        "@type": "FAQPage",
-        "@id": `${url}#faq`,
-        mainEntity: d.faq.map(({ q, a }) => ({
-          "@type": "Question",
-          name: q,
-          acceptedAnswer: { "@type": "Answer", text: a },
-        })),
-      },
+      faqJsonLd(`${url}#faq`, d.faq),
       {
         "@type": "BreadcrumbList",
         itemListElement: [
@@ -98,25 +93,15 @@ function subServiceJsonLd(slug: string, d: SubServiceData) {
   }
 }
 
-function SectionTitle({ title, lead }: { title: string; lead?: string }) {
-  return (
-    <div className="text-center max-w-2xl mx-auto space-y-3 mb-12 md:mb-16">
-      <h2 className="ff-display font-['Audiowide'] text-2xl md:text-4xl font-bold tracking-tight uppercase text-[#1a1c18]">
-        {title}
-      </h2>
-      <div className="w-16 h-1 bg-[#a5cd38] mx-auto"></div>
-      {lead && <p className="text-base text-[#1a1c18]/70">{lead}</p>}
-    </div>
-  )
-}
-
-function Photo({ src, alt, widths, sizes, zoom }: { src: string; alt: string; widths: number[]; sizes: string; zoom?: boolean }) {
+export function Photo({ src, alt, widths, sizes, zoom }: { src: string; alt: string; widths: number[]; sizes: string; zoom?: boolean }) {
   return (
     <img
       src={cld(src, widths[1] ?? widths[0])}
       srcSet={cldSrcSet(src, widths)}
       sizes={sizes}
       alt={alt}
+      width={widths[widths.length - 1]}
+      height={Math.round((widths[widths.length - 1] * 3) / 4)}
       className={`h-full w-full object-cover${zoom ? " group-hover:scale-105 transition-transform duration-500" : ""}`}
     />
   )
@@ -132,7 +117,7 @@ function Band({ tone, children }: { tone: "white" | "gray"; children: ReactNode 
 }
 
 function SubServiceContent({ slug, data }: { slug: string; data: SubServiceData }) {
-  const { parent, parentTitle, title, subtitle, seoH1, heroImg, heroFocus, images, intro, cards, options, scale, projects, faq } = data
+  const { parent, parentTitle, title, subtitle, seoH1, heroImg, heroFocus, images, intro, cards, options, scale, projects, faq, related } = data
   usePageMeta({
     title: data.seoTitle,
     description: data.seoDescription,
@@ -161,6 +146,8 @@ function SubServiceContent({ slug, data }: { slug: string; data: SubServiceData 
               srcSet={cldSrcSet(heroImg, [800, 1200, 1600, 2000])}
               sizes="100vw"
               alt={title}
+              width={1920}
+              height={1080}
               {...{ fetchpriority: "high" }}
               style={{ objectPosition: heroFocus }}
               className="absolute inset-0 w-full h-full object-cover opacity-35 filter brightness-90"
@@ -286,7 +273,7 @@ function SubServiceContent({ slug, data }: { slug: string; data: SubServiceData 
                     </div>
                     <div className="p-6 space-y-2">
                       <h3 className="ff-display font-['Audiowide'] text-base font-bold uppercase">{p.name}</h3>
-                      <p className="text-[11px] font-mono font-bold uppercase text-[#637f1d]">{p.place}</p>
+                      <p className="text-[11px] font-mono font-bold uppercase text-[#5b761a]">{p.place}</p>
                       <p className="text-sm text-[#1a1c18]/75 leading-relaxed">{p.text}</p>
                     </div>
                   </article>
@@ -296,7 +283,7 @@ function SubServiceContent({ slug, data }: { slug: string; data: SubServiceData 
                 <Link
                   to={`/proyectos?filtro=${parent}`}
                   onClick={toTop}
-                  className="group text-xs font-bold tracking-wider uppercase text-[#637f1d] hover:text-[#1a1c18] inline-flex items-center gap-2 border-b-2 border-[#637f1d] hover:border-[#1a1c18] pb-1 transition-colors cursor-pointer"
+                  className="group text-xs font-bold tracking-wider uppercase text-[#5b761a] hover:text-[#1a1c18] inline-flex items-center gap-2 border-b-2 border-[#5b761a] hover:border-[#1a1c18] pb-1 transition-colors cursor-pointer"
                 >
                   <span>Ver más proyectos</span>
                   <ArrowRight size={14} className="group-hover:translate-x-1 transition-transform" />
@@ -307,21 +294,37 @@ function SubServiceContent({ slug, data }: { slug: string; data: SubServiceData 
 
           {/* PREGUNTAS FRECUENTES */}
           <Band tone={nextTone()}>
-            <div className="max-w-4xl mx-auto">
-              <SectionTitle title="Preguntas frecuentes" />
-              <div className="divide-y divide-black/10 border-y border-black/10">
-                {faq.map(({ q, a }) => (
-                  <details key={q} className="group py-5">
-                    <summary className="flex items-center justify-between gap-6 cursor-pointer list-none [&::-webkit-details-marker]:hidden">
-                      <h3 className="text-base md:text-lg font-bold text-[#1a1c18]">{q}</h3>
-                      <Plus size={20} className="shrink-0 text-[#a5cd38] transition-transform duration-300 group-open:rotate-45" />
-                    </summary>
-                    <p className="pt-3 pr-10 text-base text-[#1a1c18]/75 leading-relaxed">{a}</p>
-                  </details>
-                ))}
-              </div>
-            </div>
+            <FaqList faq={faq} />
           </Band>
+
+          {/* SERVICIOS RELACIONADOS (enlaces entre páginas de detalle) */}
+          {related && related.length > 0 && (
+            <Band tone={nextTone()}>
+              <SectionTitle title="Servicios relacionados" />
+              <div className={`grid grid-cols-1 ${gridCols(related.length)} gap-6`}>
+                {related.map((s) => {
+                  const r = SUB_SERVICES[s]
+                  if (!r) return null
+                  return (
+                    <Link
+                      key={s}
+                      to={`/soluciones/${s}`}
+                      onClick={toTop}
+                      className="group bg-white border border-black/10 rounded-sm overflow-hidden shadow-md hover:shadow-xl transition-all duration-300 flex flex-col cursor-pointer"
+                    >
+                      <div className="aspect-[4/3] overflow-hidden bg-black">
+                        <Photo src={r.heroImg} alt={r.title} widths={[400, 700, 1000]} sizes={imgSizes(related.length)} zoom />
+                      </div>
+                      <div className="p-6 flex items-center justify-between gap-4">
+                        <h3 className="ff-display font-['Audiowide'] text-base font-bold uppercase">{r.title}</h3>
+                        <ArrowRight size={18} className="shrink-0 text-[#a5cd38] group-hover:translate-x-1 transition-transform" />
+                      </div>
+                    </Link>
+                  )
+                })}
+              </div>
+            </Band>
+          )}
 
           {/* CTA FINAL (igual al de las soluciones) */}
           <section className="bg-[#1a1c18] text-white py-16 border-t border-white/10">

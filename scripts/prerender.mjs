@@ -20,6 +20,7 @@ const ROUTES = [
   "/contacto",
   ...Object.keys(servicios).map((s) => `/soluciones/${s}`),
   ...Object.keys(subservicios).map((s) => `/soluciones/${s}`),
+  "/guias/permisos-carteles-caba",
 ];
 
 const template = fs.readFileSync(path.join(dist, "index.html"), "utf8");

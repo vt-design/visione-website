@@ -21,7 +21,8 @@
       "paragraphs": [
         "Las letras corpóreas son letras y logos con volumen propio: tienen frente, laterales y profundidad, y se fijan sobre la fachada, sobre una base o separadas de la pared. Por eso se leen desde lejos, de día y de noche, y le dan a una marca una presencia que un cartel plano no logra.",
         "En Visione diseñamos, fabricamos e instalamos letras y logos corpóreos a medida para comercios, empresas, clínicas, plantas industriales y edificios corporativos. Hacemos desde piezas para una recepción hasta letras monumentales instaladas en altura, con envío y colocación en toda la Argentina.",
-        "Cada proyecto empieza por las mismas preguntas: dónde va el cartel, desde qué distancia se tiene que leer y si necesita verse de noche. Con esas respuestas definimos el material, el tamaño y el tipo de iluminación, y te mostramos un render antes de fabricar."
+        "Cada proyecto empieza por las mismas preguntas: dónde va el cartel, desde qué distancia se tiene que leer y si necesita verse de noche. Con esas respuestas definimos el material, el tamaño y el tipo de iluminación, y te mostramos un render antes de fabricar.",
+        "Trabajamos desde nuestra base en la Ciudad de Buenos Aires y nos ocupamos de todo el proceso: relevamiento del frente, diseño y render, fabricación de las letras en acero inoxidable, chapa o acrílico, instalación y conexión de la iluminación LED. Si el local está en un Área de Protección Histórica (APH) de CABA, las letras sueltas corpóreas suelen ser el tipo de cartel frontal que admite la normativa."
       ]
     },
     "scale": {
@@ -77,8 +78,16 @@
         "a": "Sí. Hacemos envíos y colocación en toda la Argentina. Por ejemplo, instalamos cartelería corpórea para Grupo Galeno en Neuquén y Corrientes, y para Dunlop en Córdoba."
       },
       {
-        "q": "¿Qué necesito para pedir un presupuesto?",
+        "q": "¿Qué necesito para pedir un presupuesto de letras corpóreas?",
         "a": "Fotos del lugar donde va el cartel, medidas aproximadas, el logo o la tipografía de la marca y si necesita iluminación. Si hace falta, coordinamos una visita técnica. Con eso preparamos el presupuesto y un render de la propuesta."
+      },
+      {
+        "q": "¿Qué carteles se permiten en un Área de Protección Histórica de CABA?",
+        "a": "En las Áreas de Protección Histórica (APH) la Ley 2936 admite solo anuncios frontales simples, que no superen el 5% de la fachada y con dictamen del Consejo Asesor de Asuntos Patrimoniales. En la práctica, las letras sueltas corpóreas son la solución más usada en estos frentes. Los carteles salientes y las marquesinas no se permiten.",
+        "link": {
+          "to": "/guias/permisos-carteles-caba",
+          "label": "Ver la guía de permisos en CABA"
+        }
       },
       {
         "q": "¿Los trabajos tienen garantía?",
@@ -132,7 +141,12 @@
           "imageAlt": "Letras corpóreas con leds de punto verdes de una farmacia"
         }
       ]
-    }
+    },
+    "related": [
+      "marquesinas-y-carteles-salientes",
+      "carteles-led",
+      "revestimiento-acm"
+    ]
   },
   "marquesinas-y-carteles-salientes": {
     "parent": "carteleria",
@@ -141,7 +155,7 @@
     "subtitle": "Marquesinas con corpóreos y carteles bandera a medida, con o sin iluminación LED, para que tu local se vea desde la vereda y desde la calle.",
     "seoH1": "Marquesinas con corpóreos y carteles salientes (cartel bandera) a medida",
     "seoTitle": "Marquesinas y Carteles Salientes a Medida | Visione",
-    "seoDescription": "Diseñamos, fabricamos e instalamos marquesinas en ACM con letras corpóreas y carteles salientes tipo bandera, con iluminación LED. Envíos y colocación en todo el país.",
+    "seoDescription": "Diseñamos, fabricamos e instalamos marquesinas en ACM con letras corpóreas y carteles salientes tipo bandera con LED. Colocación en todo el país.",
     "heroImg": "https://res.cloudinary.com/uxddjova/image/upload/v1795740362/carteleria-cartel-service-planet-honda-concesionaria-1s7ngb.webp",
     "heroFocus": "center",
     "images": [
@@ -155,7 +169,8 @@
       "paragraphs": [
         "La marquesina es el cartel que corona el ingreso de un local: una base revestida, generalmente en aluminio compuesto (ACM), sobre la que se aplican letras y logos corpóreos y la iluminación. Es lo primero que ve un cliente cuando llega y define la imagen de todo el frente.",
         "El cartel saliente, o cartel bandera, se instala perpendicular a la fachada. Está pensado para el tráfico peatonal: quien camina por la vereda lo ve desde lejos y desde ambos lados, aunque todavía no tenga el frente del local a la vista.",
-        "En Visione diseñamos y fabricamos los dos, a medida de cada frente. Combinamos revestimientos, corpóreos, calados y distintos modos de iluminación para lograr un resultado visual que se destaque en la cuadra, y los instalamos en cualquier punto del país."
+        "En Visione diseñamos y fabricamos los dos, a medida de cada frente. Combinamos revestimientos, corpóreos, calados y distintos modos de iluminación para lograr un resultado visual que se destaque en la cuadra, y los instalamos en cualquier punto del país.",
+        "En la Ciudad de Buenos Aires las dos piezas están reguladas por la Ley 2936 de Publicidad Exterior: el cartel saliente puede sobresalir hasta 0,80 o 1 metro según la zona y se instala desde los 2,50 metros de altura, y la marquesina va por encima de los 3 metros. Tenemos en cuenta estas medidas desde el diseño."
       ]
     },
     "cards": {
@@ -239,21 +254,26 @@
         "a": "La base suele revestirse en aluminio compuesto (ACM), por su terminación y durabilidad. También trabajamos chapa galvanizada pintada, acrílico, madera, lona o césped sintético. Las letras y logos se hacen en acero inoxidable, chapa o acrílico."
       },
       {
-        "q": "¿Cuánto dura la iluminación LED?",
-        "a": "Usamos LED de alta densidad, de bajo consumo y una vida útil de alrededor de 50.000 horas."
+        "q": "¿Hace falta un permiso para instalar una marquesina o un cartel saliente en CABA?",
+        "a": "Sí. En la Ciudad de Buenos Aires los carteles frontales, salientes y las marquesinas necesitan permiso según la Ley 2936 de Publicidad Exterior, y no todas las zonas los admiten: por ejemplo, las marquesinas no se permiten en distritos residenciales R1 y R2 ni en Áreas de Protección Histórica. En nuestra guía de permisos explicamos las medidas y requisitos principales.",
+        "link": {
+          "to": "/guias/permisos-carteles-caba",
+          "label": "Ver la guía de permisos en CABA"
+        }
       },
       {
-        "q": "¿Trabajan fuera de Buenos Aires?",
-        "a": "Sí. Hacemos envíos y colocación en toda la Argentina."
+        "q": "¿Qué medidas puede tener un cartel saliente en CABA?",
+        "a": "Según la Ley 2936, el cartel saliente puede tener hasta 0,40 metros de ancho y sobresalir hasta 0,80 metros en zonas residenciales o hasta 1 metro en zonas comerciales, y se instala a partir de los 2,50 metros medidos desde la vereda. Se admite uno por fachada del local."
       },
       {
-        "q": "¿Qué necesito para pedir un presupuesto?",
+        "q": "¿Qué necesito para pedir un presupuesto de una marquesina o cartel saliente?",
         "a": "Fotos del frente, medidas aproximadas, el logo de la marca y si querés que el cartel vaya iluminado. Si hace falta, coordinamos una visita técnica. Con eso preparamos el presupuesto y un render de la propuesta."
-      },
-      {
-        "q": "¿Los trabajos tienen garantía?",
-        "a": "Sí. Respaldamos todos nuestros trabajos con garantía, desde la fabricación hasta la instalación."
       }
+    ],
+    "related": [
+      "letras-corporeas",
+      "carteles-led",
+      "revestimiento-acm"
     ]
   },
   "totems-y-gran-formato": {
@@ -276,7 +296,8 @@
       "paragraphs": [
         "Un tótem es un cartel independiente del edificio: una estructura vertical, apoyada en el suelo, que identifica a la marca desde lejos. Es la solución para concesionarias, estaciones de servicio, plantas industriales, hoteles y locales que están retirados de la línea de la calle o que necesitan verse desde una ruta.",
         "Los hacemos revestidos en aluminio compuesto (ACM), con letras y elementos corpóreos aplicados o con diseños calados, y con distintas opciones de iluminación LED. También fabricamos torres publicitarias y letras y logos de grandes dimensiones en chapa, acrílico y acero inoxidable.",
-        "Contamos con personal capacitado y el equipamiento necesario para fabricar e instalar carteles de gran escala, incluidos los trabajos en altura, en cualquier punto del país."
+        "Contamos con personal capacitado y el equipamiento necesario para fabricar e instalar carteles de gran escala, incluidos los trabajos en altura, en cualquier punto del país.",
+        "Un tótem bien resuelto combina tres cosas: una estructura metálica firme, un revestimiento prolijo en los colores de la marca y una iluminación que lo haga legible de noche. Nos ocupamos de las tres, desde el diseño y el render hasta la base, el montaje y la conexión eléctrica en obra."
       ]
     },
     "cards": {
@@ -368,13 +389,18 @@
         "a": "Sí. Fabricamos la estructura y el revestimiento e instalamos el tótem en obra, incluidos los trabajos en altura."
       },
       {
-        "q": "¿Trabajan fuera de Buenos Aires?",
-        "a": "Sí. Hacemos envíos y colocación en toda la Argentina."
+        "q": "¿Cuándo conviene un tótem en lugar de un cartel en el frente?",
+        "a": "Cuando el local está retirado de la línea de la calle, cuando el frente queda tapado por árboles o por otros edificios, o cuando la marca necesita verse desde una ruta o una avenida con tránsito rápido. Por eso es la opción habitual en concesionarias, estaciones de servicio, hoteles y plantas industriales."
       },
       {
-        "q": "¿Qué necesito para pedir un presupuesto?",
+        "q": "¿Qué necesito para pedir un presupuesto de un tótem?",
         "a": "Fotos del lugar donde va el tótem, la altura aproximada que buscás, el logo de la marca y si necesita iluminación. Si hace falta, coordinamos una visita técnica. Con eso preparamos el presupuesto y un render de la propuesta."
       }
+    ],
+    "related": [
+      "revestimiento-acm",
+      "carteles-led",
+      "letras-corporeas"
     ]
   },
   "carteles-led": {
@@ -397,7 +423,8 @@
       "paragraphs": [
         "Un cartel iluminado sigue trabajando para la marca cuando cierra el local. La iluminación LED permite que letras, logos y carteles se lean de noche con gran definición, con un consumo bajo y una vida útil muy larga.",
         "Incorporamos sistemas LED de calidad, seleccionados por su eficiencia, durabilidad, intensidad y definición visual. Usamos LED de alta densidad, con una vida útil de alrededor de 50.000 horas, y ofrecemos distintas alternativas: desde puntos de luz hasta iluminación difusa, o iluminación frontal y lateral en piezas de acrílico.",
-        "Cada tipo de iluminación genera un efecto distinto. Te asesoramos sobre cuál logra el mejor impacto visual según el material de las letras, el frente y la distancia desde la que se tiene que ver el cartel."
+        "Cada tipo de iluminación genera un efecto distinto. Te asesoramos sobre cuál logra el mejor impacto visual según el material de las letras, el frente y la distancia desde la que se tiene que ver el cartel.",
+        "La iluminación se puede aplicar a casi cualquier pieza: letras corpóreas, logos, marquesinas, tótems y carteles salientes. Diseñamos el cartel junto con su iluminación, fabricamos las piezas en nuestro taller de Buenos Aires y las instalamos con la conexión eléctrica resuelta, en cualquier punto del país."
       ]
     },
     "cards": {
@@ -477,13 +504,18 @@
         "a": "Sí, desarrollamos carteles con iluminación alimentada por energía solar. Consultanos por tu proyecto."
       },
       {
-        "q": "¿Trabajan fuera de Buenos Aires?",
-        "a": "Sí. Hacemos envíos y colocación en toda la Argentina."
+        "q": "¿Un cartel LED consume mucha electricidad?",
+        "a": "No. El LED consume bastante menos que los tubos fluorescentes o el neón de gas que se usaban antes para iluminar carteles, y casi no genera calor. Por eso es la opción estándar para letras y carteles que quedan encendidos toda la noche."
       },
       {
-        "q": "¿Qué necesito para pedir un presupuesto?",
+        "q": "¿Qué necesito para pedir un presupuesto de un cartel LED?",
         "a": "Fotos del lugar donde va el cartel, medidas aproximadas, el logo de la marca y el tipo de iluminación que te interesa. Si hace falta, coordinamos una visita técnica. Con eso preparamos el presupuesto y un render de la propuesta."
       }
+    ],
+    "related": [
+      "letras-corporeas",
+      "marquesinas-y-carteles-salientes",
+      "totems-y-gran-formato"
     ]
   },
   "ploteo-de-vehiculos": {
@@ -506,7 +538,8 @@
       "paragraphs": [
         "El ploteo vehicular transforma los vehículos de una empresa en piezas de publicidad que recorren la ciudad todos los días. Es una de las formas de publicidad vial con mejor rendimiento: el mensaje se ve en la calle, en el tránsito y en cada lugar donde el vehículo estaciona.",
         "Rotulamos autos, utilitarios, minibuses y flotas corporativas e industriales con vinilos autoadhesivos de alta durabilidad y resistencia UV, que mantienen los colores de la marca expuestos al sol y a la intemperie. Así trabajamos, por ejemplo, los autos de Verisure y los minibuses de Turismo Riho.",
-        "Nos ocupamos del diseño adaptado a cada modelo, de la impresión y del corte, y de la colocación, para que toda la flota quede con la misma imagen."
+        "Nos ocupamos del diseño adaptado a cada modelo, de la impresión y del corte, y de la colocación, para que toda la flota quede con la misma imagen.",
+        "El trabajo se hace en tres pasos: tomamos las medidas y fotos del vehículo, adaptamos el diseño a su carrocería con un render para aprobar, e imprimimos o cortamos el vinilo y lo colocamos."
       ]
     },
     "cards": {
@@ -548,7 +581,7 @@
     "faq": [
       {
         "q": "¿Cuánto dura un ploteo vehicular?",
-        "a": "Usamos vinilos autoadhesivos de alta durabilidad y resistencia UV, pensados para estar al aire libre y mantener los colores con el sol."
+        "a": "Depende del vinilo y de cuánto sol reciba el vehículo. Como referencia, los fabricantes indican entre 5 y 7 años al exterior para los vinilos fundidos de uso vehicular y entre 3 y 5 años para los calandrados. Usamos vinilos de alta durabilidad con resistencia UV para que los colores se mantengan."
       },
       {
         "q": "¿Qué diferencia hay entre vinilo impreso y vinilo de corte?",
@@ -559,13 +592,18 @@
         "a": "Sí. Adaptamos el diseño a cada modelo de vehículo para que toda la flota tenga la misma imagen."
       },
       {
-        "q": "¿Trabajan fuera de Buenos Aires?",
-        "a": "Sí. Hacemos envíos y colocación en toda la Argentina."
+        "q": "¿El ploteo daña la pintura del vehículo?",
+        "a": "No, si se usa vinilo de calidad sobre pintura original en buen estado. El vinilo además protege la pintura del sol y de pequeños roces, y se puede retirar más adelante, por ejemplo cuando se renueva la imagen de la flota o se vende el vehículo."
       },
       {
-        "q": "¿Qué necesito para pedir un presupuesto?",
+        "q": "¿Qué necesito para pedir un presupuesto de ploteo de vehículos?",
         "a": "El modelo y la cantidad de vehículos, fotos de cada lateral y el logo o diseño que querés aplicar. Si hace falta, coordinamos una visita técnica. Con eso preparamos el presupuesto y un render de la propuesta."
       }
+    ],
+    "related": [
+      "vinilos-y-esmerilados",
+      "gigantografias",
+      "letras-corporeas"
     ]
   },
   "vinilos-y-esmerilados": {
@@ -589,7 +627,8 @@
       "paragraphs": [
         "Los vinilos son una de las formas más versátiles de llevar la identidad de una marca a un espacio. Sobre un vidrio dan privacidad sin quitar luz; sobre una pared, se convierten en murales, señalética o mensajes institucionales.",
         "Trabajamos vinilos esmerilados, de corte, impresos y microperforados para oficinas, salas de reunión, consultorios, clínicas y vidrieras comerciales. Cada diseño se adapta a las medidas exactas de cada vidrio y a los colores de la marca.",
-        "Nos encargamos del diseño, la impresión o el corte y la colocación, para que el resultado quede prolijo y sin burbujas, tanto en un local como en una oficina completa."
+        "Nos encargamos del diseño, la impresión o el corte y la colocación, para que el resultado quede prolijo y sin burbujas, tanto en un local como en una oficina completa.",
+        "El vinilo esmerilado es la solución más usada para dar privacidad en oficinas y consultorios: imita el vidrio arenado, deja pasar la luz y se puede combinar con logos, franjas o textos calados. Se coloca sin obra, sin cambiar el vidrio, y se puede retirar más adelante si el espacio cambia de uso."
       ]
     },
     "cards": {
@@ -683,13 +722,18 @@
         "a": "Sí. Hacemos murales impresos, textos institucionales en vinilo de corte y señalética para paredes de oficinas, showrooms y consultorios."
       },
       {
-        "q": "¿Trabajan fuera de Buenos Aires?",
-        "a": "Sí. Hacemos envíos y colocación en toda la Argentina."
+        "q": "¿Se pueden quitar los vinilos sin dañar el vidrio?",
+        "a": "Sí. Los vinilos se retiran del vidrio sin dañarlo, por eso son una buena opción para oficinas alquiladas o espacios que pueden cambiar de uso. Se pueden reemplazar por un diseño nuevo sin cambiar el vidrio."
       },
       {
-        "q": "¿Qué necesito para pedir un presupuesto?",
+        "q": "¿Qué necesito para pedir un presupuesto de vinilos?",
         "a": "Fotos de los vidrios o paredes, medidas aproximadas, el logo de la marca y la idea del diseño. Si hace falta, coordinamos una visita técnica. Con eso preparamos el presupuesto y un render de la propuesta."
       }
+    ],
+    "related": [
+      "gigantografias",
+      "ploteo-de-vehiculos",
+      "letras-corporeas"
     ]
   },
   "gigantografias": {
@@ -712,7 +756,8 @@
       "paragraphs": [
         "Las gigantografías son la forma más directa de comunicar en grande: un frente de obra, una fachada, un evento o una pared interior se convierten en una pieza de comunicación visible desde lejos.",
         "Imprimimos lonas de alta resistencia para frentes de obra, banners publicitarios y vallas, con tintas ecológicas de secado UV. También hacemos vinilos de gran formato, estandartes de tela y cuadros en papel fotográfico y tela canvas para interiores y showrooms.",
-        "Nos ocupamos del diseño, la impresión y la colocación, y hacemos envíos a todo el país."
+        "Nos ocupamos del diseño, la impresión y la colocación, y hacemos envíos a todo el país.",
+        "Cada pieza se define según dónde va a estar: al exterior usamos lonas de alta resistencia con terminación de ojales o bastidor para que queden tensas, y al interior papel fotográfico, tela canvas o vinilo. Imprimimos en nuestro taller de Buenos Aires, colocamos en obra y despachamos piezas a todo el país."
       ]
     },
     "cards": {
@@ -800,13 +845,18 @@
         "a": "Sí. Imprimimos en papel fotográfico, tela canvas y vinilo para cuadros, murales y gráfica de showrooms y oficinas."
       },
       {
-        "q": "¿Hacen envíos?",
-        "a": "Sí, hacemos envíos al interior del país."
+        "q": "¿Cómo se coloca una lona en un frente de obra?",
+        "a": "Según el tamaño y el lugar, la lona se tensa sobre un bastidor o se fija a la estructura o al cerco de obra mediante ojales reforzados. La terminación se define al imprimir, para que la pieza quede tensa, prolija y resista el viento. Hacemos envíos a todo el país."
       },
       {
-        "q": "¿Qué necesito para pedir un presupuesto?",
+        "q": "¿Qué necesito para pedir un presupuesto de una gigantografía?",
         "a": "Las medidas de la pieza, dónde va a ir (interior o exterior), el diseño o la idea y la cantidad. Si hace falta, coordinamos una visita técnica. Con eso preparamos el presupuesto y un render de la propuesta."
       }
+    ],
+    "related": [
+      "vinilos-y-esmerilados",
+      "ploteo-de-vehiculos",
+      "totems-y-gran-formato"
     ]
   },
   "revestimiento-acm": {
@@ -816,7 +866,7 @@
     "subtitle": "Frentes, aleros, arcos y tótems revestidos en aluminio compuesto, con terminación uniforme y larga vida útil.",
     "seoH1": "Revestimiento de fachadas en aluminio compuesto (ACM / Alucobond)",
     "seoTitle": "Revestimiento de Fachadas en ACM (Alucobond) | Visione",
-    "seoDescription": "Revestimos frentes, aleros, arcos y tótems en aluminio compuesto (ACM / Alucobond), con letras corpóreas e iluminación. Diseño, fabricación e instalación en todo el país.",
+    "seoDescription": "Revestimos frentes, aleros, arcos y tótems en aluminio compuesto (ACM / Alucobond) con letras corpóreas e iluminación. Instalación en todo el país.",
     "heroImg": "https://res.cloudinary.com/uxddjova/image/upload/v1795727934/revestimientos-fachada-acm-diggit-contrapicado-1hzcgl.webp",
     "heroFocus": "center",
     "images": [
@@ -830,7 +880,8 @@
       "paragraphs": [
         "El ACM, o aluminio compuesto, es un panel formado por dos láminas de aluminio con un núcleo entre ellas. Es liviano, rígido y resistente a la intemperie, y es uno de los materiales más usados para revestir fachadas comerciales y corporativas. Muchas veces se lo conoce por la marca Alucobond.",
         "Permite crear superficies modernas y versátiles, con terminaciones uniformes y gran precisión. Se adapta a diseños planos, curvos y tridimensionales, con uniones y fijaciones imperceptibles, y resuelve detalles constructivos de cada frente.",
-        "En Visione revestimos frentes completos, aleros, arcos, columnas y tótems, y los combinamos con letras corpóreas e iluminación para lograr una imagen corporativa moderna y alineada con la identidad de la marca."
+        "En Visione revestimos frentes completos, aleros, arcos, columnas y tótems, y los combinamos con letras corpóreas e iluminación para lograr una imagen corporativa moderna y alineada con la identidad de la marca.",
+        "El ACM se corta, se pliega y se fija sobre una estructura de perfiles, sin necesidad de demoler el frente existente. Por eso es una de las formas más rápidas de renovar la fachada de un local, una concesionaria o un edificio corporativo, con un resultado uniforme en los colores exactos de la marca."
       ]
     },
     "cards": {
@@ -904,13 +955,18 @@
         "a": "Sí. Hacemos envíos y colocación en toda la Argentina. Por ejemplo, revestimos el Duty Free Shop de Puerto Iguazú, en Misiones."
       },
       {
-        "q": "¿Qué necesito para pedir un presupuesto?",
-        "a": "Fotos del frente, medidas aproximadas, el color o la idea del diseño y si va a llevar letras o iluminación. Si hace falta, coordinamos una visita técnica. Con eso preparamos el presupuesto y un render de la propuesta."
+        "q": "¿El ACM sirve para interiores?",
+        "a": "Sí. Además de fachadas, se usa en interiores para revestir columnas, mostradores, recepciones y paredes de showrooms, porque es liviano, rígido y tiene una terminación uniforme."
       },
       {
-        "q": "¿Los trabajos tienen garantía?",
-        "a": "Sí. Respaldamos todos nuestros trabajos con garantía, desde la fabricación hasta la instalación."
+        "q": "¿Qué necesito para pedir un presupuesto de un revestimiento en ACM?",
+        "a": "Fotos del frente, medidas aproximadas, el color o la idea del diseño y si va a llevar letras o iluminación. Si hace falta, coordinamos una visita técnica. Con eso preparamos el presupuesto y un render de la propuesta."
       }
+    ],
+    "related": [
+      "revestimiento-chapa",
+      "marquesinas-y-carteles-salientes",
+      "totems-y-gran-formato"
     ]
   },
   "revestimiento-chapa": {
@@ -920,7 +976,7 @@
     "subtitle": "Chapa galvanizada calada, plegada y moldeada para frentes con textura, volumen e identidad propia.",
     "seoH1": "Revestimiento de fachadas en chapa calada y plegada",
     "seoTitle": "Revestimiento de Fachadas en Chapa Calada | Visione",
-    "seoDescription": "Revestimientos de frentes en chapa galvanizada calada, plegada y moldeada, con diseños a medida, letras corpóreas e iluminación. Fabricación e instalación en todo el país.",
+    "seoDescription": "Revestimiento de frentes en chapa galvanizada calada, plegada y moldeada, con diseños a medida, letras corpóreas e iluminación. En todo el país.",
     "heroImg": "https://res.cloudinary.com/uxddjova/image/upload/v1795727512/revestimientos-chapa-calada-azul-bona-professional-1q8cx2.webp",
     "heroFocus": "center",
     "images": [
@@ -933,7 +989,8 @@
       "paragraphs": [
         "La chapa galvanizada combina resistencia y versatilidad. Permite desarrollar piezas planas, plegadas, moldeadas y caladas, y por eso es una excelente opción para crear revestimientos, formas y detalles con identidad propia.",
         "Con la chapa calada, el diseño se recorta en la propia superficie: hojas, ondas, patrones o el logo de la marca. Con la chapa plegada se logran volúmenes, texturas y un marcado efecto tridimensional. Ambas se pintan en los colores de la marca y se combinan con letras corpóreas e iluminación LED.",
-        "En Visione diseñamos el patrón, fabricamos las piezas e instalamos el revestimiento, para que el frente del local se convierta en una extensión de la marca. Así lo hicimos en los frentes de Zoja, con chapa calada verde y un diseño de hojas, y de Bona Professional, con chapa calada azul y un diseño de ondas."
+        "En Visione diseñamos el patrón, fabricamos las piezas e instalamos el revestimiento, para que el frente del local se convierta en una extensión de la marca. Así lo hicimos en los frentes de Zoja, con chapa calada verde y un diseño de hojas, y de Bona Professional, con chapa calada azul y un diseño de ondas.",
+        "La chapa galvanizada tiene un recubrimiento de zinc que la protege de la corrosión, y la pintura en los colores de la marca suma otra capa de protección y define la estética del frente. Calamos el diseño en nuestro taller de Buenos Aires con el patrón que elijas y la instalamos sobre una estructura propia."
       ]
     },
     "cards": {
@@ -970,20 +1027,16 @@
         "a": "La chapa galvanizada permite calar, plegar y moldear piezas con mucha libertad de diseño. El ACM da superficies lisas y uniformes de gran precisión. Muchas veces se combinan en un mismo frente."
       },
       {
-        "q": "¿Se puede combinar con letras corpóreas e iluminación?",
+        "q": "¿Se pueden sumar letras corpóreas e iluminación a un frente de chapa?",
         "a": "Sí. Sobre el revestimiento aplicamos letras y logos corpóreos y, si el diseño lo pide, iluminación LED."
       },
       {
-        "q": "¿Trabajan fuera de Buenos Aires?",
-        "a": "Sí. Hacemos envíos y colocación en toda la Argentina."
+        "q": "¿La chapa galvanizada se oxida?",
+        "a": "La chapa galvanizada tiene un recubrimiento de zinc que la protege de la corrosión, y la pintura suma otra capa de protección. Por eso es un material adecuado para revestimientos de frentes expuestos a la intemperie."
       },
       {
-        "q": "¿Qué necesito para pedir un presupuesto?",
+        "q": "¿Qué necesito para pedir un presupuesto de un revestimiento en chapa?",
         "a": "Fotos del frente, medidas aproximadas y la idea del diseño o el patrón que te gustaría. Si hace falta, coordinamos una visita técnica. Con eso preparamos el presupuesto y un render de la propuesta."
-      },
-      {
-        "q": "¿Los trabajos tienen garantía?",
-        "a": "Sí. Respaldamos todos nuestros trabajos con garantía, desde la fabricación hasta la instalación."
       }
     ],
     "projects": {
@@ -1008,6 +1061,11 @@
           "image": "https://res.cloudinary.com/uxddjova/image/upload/v1795727845/carteleria-letras-corporeas-navarro-ache-fachada-1ybhuz.webp"
         }
       ]
-    }
+    },
+    "related": [
+      "revestimiento-acm",
+      "letras-corporeas",
+      "marquesinas-y-carteles-salientes"
+    ]
   }
 }

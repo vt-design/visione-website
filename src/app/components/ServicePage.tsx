@@ -7,6 +7,7 @@ import NotFoundPage from "../NotFoundPage"
 import { LazyImg, usePreloadImages } from "./LazyImg"
 import { SITE_URL, usePageMeta } from "../seo"
 import servicePageData from "@/data/servicios.json"
+import { FaqList, faqJsonLd, type FaqItem } from "./Faq"
 
 // Páginas de detalle (/soluciones/letras-corporeas…): se descargan sólo al abrirlas.
 const SubServicePage = lazy(() => import("./SubServicePage"))
@@ -44,6 +45,8 @@ export function PhotoCarousel({ images, initialImage, title }: PhotoCarouselProp
           key={images[currentIndex]}
           src={images[currentIndex]}
           alt={`${title}, foto ${currentIndex + 1} de ${images.length}`}
+          width={1400}
+          height={1120}
           className="h-full w-full object-cover transition-transform duration-500 group-hover:scale-[1.02]"
         />
       </button>
@@ -116,7 +119,9 @@ type ServiceData = {
     images?: string[]
     tag: string
     slug?: string // página de detalle en /soluciones/<slug> (botón "Leer más")
+    slugLabel?: string // nombre de esa página, para el aria-label del botón
   }[]
+  faq?: FaqItem[] // preguntas frecuentes al pie de la solución
 }
 
 export function ServicePage() {
@@ -127,7 +132,7 @@ export function ServicePage() {
 }
 
 // Service + BreadcrumbList de cada solución; el proveedor es el LocalBusiness de index.html.
-function serviceJsonLd(servicio: string, title: string, description: string) {
+function serviceJsonLd(servicio: string, title: string, description: string, faq?: FaqItem[]) {
   const url = `${SITE_URL}/soluciones/${servicio}`
   return {
     "@context": "https://schema.org",
@@ -142,6 +147,7 @@ function serviceJsonLd(servicio: string, title: string, description: string) {
         provider: { "@id": `${SITE_URL}/#empresa` },
         areaServed: { "@type": "Country", name: "Argentina" },
       },
+      ...(faq?.length ? [faqJsonLd(`${url}#faq`, faq)] : []),
       {
         "@type": "BreadcrumbList",
         itemListElement: [
@@ -167,7 +173,7 @@ function ServicePageContent({
     path: `/soluciones/${servicio}`,
     image: `/og/${servicio}.jpg`, // ver scripts/og-images.mjs
     imageAlt: title,
-    jsonLd: serviceJsonLd(servicio, title, seoDescription),
+    jsonLd: serviceJsonLd(servicio, title, seoDescription, data.faq),
   })
   const serviceImages = Array.from(
     new Set([heroImg, ...features.map((feature) => feature.image)]),
@@ -186,6 +192,8 @@ function ServicePageContent({
             srcSet={heroSrcSet(heroImg)}
             sizes="100vw"
             alt={title}
+            width={1920}
+            height={1080}
             {...{ fetchpriority: "high" } /* React 18: atributo en minúsculas */}
             style={{ objectPosition: heroFocus }}
             className="absolute inset-0 w-full h-full object-cover opacity-35 filter brightness-90"
@@ -259,6 +267,7 @@ function ServicePageContent({
                         <Link
                           to={`/soluciones/${item.slug}`}
                           onClick={() => window.scrollTo({ top: 0 })}
+                          aria-label={`Leer más sobre ${item.slugLabel ?? item.title}`}
                           className="group text-xs font-bold tracking-wider uppercase text-[#637f1d] hover:text-[#1a1c18] inline-flex items-center gap-2 border-b-2 border-[#637f1d] hover:border-[#1a1c18] pb-1 transition-colors cursor-pointer"
                         >
                           <span>Leer más</span>
@@ -280,6 +289,15 @@ function ServicePageContent({
             })}
           </div>
         </section>
+
+        {/* PREGUNTAS FRECUENTES */}
+        {data.faq && data.faq.length > 0 && (
+          <section className="py-24 bg-white border-y border-black/5">
+            <div className="max-w-7xl mx-auto px-6 md:px-12">
+              <FaqList faq={data.faq} />
+            </div>
+          </section>
+        )}
 
         {/* BOTTOM CTA BANNER */}
         <section className="bg-[#1a1c18] text-white py-16 border-t border-white/10">

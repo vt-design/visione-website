@@ -19,7 +19,8 @@
           "/images/soluciones/carteleria/carteleria-letras4.webp"
         ],
         "tag": "LETRAS Y LOGOS CORPORATIVOS",
-        "slug": "letras-corporeas"
+        "slug": "letras-corporeas",
+        "slugLabel": "Letras y logos corpóreos"
       },
       {
         "title": "MARQUESINAS, CARTELES Y SALIENTES",
@@ -34,7 +35,8 @@
           "/images/soluciones/carteleria/foto-salientes-2.webp"
         ],
         "tag": "MARQUESINA, CARTELES Y SALIENTES",
-        "slug": "marquesinas-y-carteles-salientes"
+        "slug": "marquesinas-y-carteles-salientes",
+        "slugLabel": "Marquesinas y carteles salientes"
       },
       {
         "title": "GRAN FORMATO Y TOTEMS",
@@ -49,7 +51,8 @@
           "/images/soluciones/carteleria/carteleria-totem3.webp"
         ],
         "tag": "GRAN FORMATO Y TOTEMS",
-        "slug": "totems-y-gran-formato"
+        "slug": "totems-y-gran-formato",
+        "slugLabel": "Tótems y gran formato"
       },
       {
         "title": "ILUMINACIÓN LED",
@@ -59,7 +62,42 @@
           "/images/soluciones/carteleria/carteleria-iluminacion1.webp"
         ],
         "tag": "ILUMINACION",
-        "slug": "carteles-led"
+        "slug": "carteles-led",
+        "slugLabel": "Carteles LED"
+      }
+    ],
+    "faq": [
+      {
+        "q": "¿Qué tipos de carteles hacen?",
+        "a": "Diseñamos, fabricamos e instalamos letras y logos corpóreos, marquesinas, carteles salientes tipo bandera, tótems, carteles de gran formato y carteles con iluminación LED, para comercios, empresas, clínicas, concesionarias y plantas industriales de toda la Argentina.",
+        "link": {
+          "to": "/soluciones/letras-corporeas",
+          "label": "Ver letras corpóreas"
+        }
+      },
+      {
+        "q": "¿Qué diferencia hay entre una marquesina y un cartel saliente?",
+        "a": "La marquesina va sobre el frente, en general arriba del ingreso, y se lee de frente. El cartel saliente o bandera va perpendicular a la fachada y se lee desde la vereda, en ambos sentidos. Muchos locales combinan los dos.",
+        "link": {
+          "to": "/soluciones/marquesinas-y-carteles-salientes",
+          "label": "Ver marquesinas y salientes"
+        }
+      },
+      {
+        "q": "¿Hace falta permiso para instalar un cartel en CABA?",
+        "a": "Sí. En la Ciudad de Buenos Aires los carteles frontales, salientes, toldos y marquesinas están regulados por la Ley 2936 de Publicidad Exterior, que fija medidas y zonas donde se permite cada tipo. Lo resumimos en nuestra guía de permisos.",
+        "link": {
+          "to": "/guias/permisos-carteles-caba",
+          "label": "Ver la guía de permisos en CABA"
+        }
+      },
+      {
+        "q": "¿Los carteles pueden ir iluminados?",
+        "a": "Sí. Trabajamos con LED de alta densidad, retroiluminación, puntos de LED y neón LED, con bajo consumo y una vida útil de alrededor de 50.000 horas.",
+        "link": {
+          "to": "/soluciones/carteles-led",
+          "label": "Ver carteles LED"
+        }
       }
     ]
   },
@@ -80,7 +118,8 @@
           "/images/soluciones/grafica/foto-grafica-6.webp"
         ],
         "tag": "FLOTAS & VEHÍCULOS",
-        "slug": "ploteo-de-vehiculos"
+        "slug": "ploteo-de-vehiculos",
+        "slugLabel": "Ploteo de vehículos"
       },
       {
         "title": "Vinilos Decorativos & Esmerilados",
@@ -92,7 +131,8 @@
           "/images/soluciones/grafica/foto-grafica-8.webp"
         ],
         "tag": "OFICINAS & VIDRIERAS",
-        "slug": "vinilos-y-esmerilados"
+        "slug": "vinilos-y-esmerilados",
+        "slugLabel": "Vinilos y esmerilados"
       },
       {
         "title": "Impresión Gigantografía Gran Formato",
@@ -104,7 +144,34 @@
           "/images/soluciones/grafica/foto-grafica-7.webp"
         ],
         "tag": "IMPRESIÓN GIGANTE",
-        "slug": "gigantografias"
+        "slug": "gigantografias",
+        "slugLabel": "Gigantografías y gran formato"
+      }
+    ],
+    "faq": [
+      {
+        "q": "¿Qué incluye la gráfica corporativa?",
+        "a": "Ploteo y rotulación de vehículos y flotas, vinilos esmerilados, de corte, impresos y microperforados para vidrios y paredes, y gigantografías, lonas, banners y cuadros en gran formato. Nos ocupamos del diseño, la impresión y la colocación.",
+        "link": {
+          "to": "/soluciones/vinilos-y-esmerilados",
+          "label": "Ver vinilos y esmerilados"
+        }
+      },
+      {
+        "q": "¿Rotulan flotas completas de vehículos?",
+        "a": "Sí. Adaptamos el diseño a cada modelo de vehículo, de autos y utilitarios a minibuses, para que toda la flota tenga la misma imagen, con vinilos de alta durabilidad y resistencia UV.",
+        "link": {
+          "to": "/soluciones/ploteo-de-vehiculos",
+          "label": "Ver ploteo de vehículos"
+        }
+      },
+      {
+        "q": "¿Imprimen lonas para frentes de obra?",
+        "a": "Sí. Imprimimos lonas de alta resistencia con tintas ecológicas de secado UV para frentes de obra, vallas y fachadas, y las colocamos tensadas sobre bastidor o con ojales.",
+        "link": {
+          "to": "/soluciones/gigantografias",
+          "label": "Ver gigantografías"
+        }
       }
     ]
   },
@@ -127,7 +194,8 @@
           "/images/soluciones/revestimientos/foto-acm-4.webp"
         ],
         "tag": "FACHADAS ACM",
-        "slug": "revestimiento-acm"
+        "slug": "revestimiento-acm",
+        "slugLabel": "Revestimiento en ACM"
       },
       {
         "title": "Chapa galvanizada",
@@ -138,7 +206,30 @@
           "/images/soluciones/revestimientos/foto-chapa-2.webp"
         ],
         "tag": "CHAPA GALVANIZADA",
-        "slug": "revestimiento-chapa"
+        "slug": "revestimiento-chapa",
+        "slugLabel": "Revestimiento en chapa"
+      }
+    ],
+    "faq": [
+      {
+        "q": "¿Qué materiales usan para revestir frentes?",
+        "a": "Trabajamos principalmente con paneles de aluminio compuesto (ACM, también conocido por la marca Alucobond) y con chapa galvanizada plegada, moldeada o calada, pintada en los colores de la marca.",
+        "link": {
+          "to": "/soluciones/revestimiento-acm",
+          "label": "Ver revestimiento en ACM"
+        }
+      },
+      {
+        "q": "¿Qué conviene más, ACM o chapa?",
+        "a": "El ACM da superficies lisas y uniformes de gran precisión, ideales para frentes corporativos. La chapa galvanizada permite calar, plegar y moldear piezas con mucha libertad de diseño, como patrones de hojas u ondas. Muchas veces se combinan en un mismo frente.",
+        "link": {
+          "to": "/soluciones/revestimiento-chapa",
+          "label": "Ver revestimiento en chapa"
+        }
+      },
+      {
+        "q": "¿Se puede revestir un frente sin hacer obra?",
+        "a": "En general sí: los paneles se fijan sobre una estructura de perfiles colocada sobre la fachada existente, sin demolerla. Así se renueva la imagen de un local o un edificio en poco tiempo y se pueden sumar letras corpóreas e iluminación."
       }
     ]
   }
