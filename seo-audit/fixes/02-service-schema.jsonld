@@ -1,0 +1,38 @@
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Service",
+      "@id": "https://visione.com.ar/soluciones/carteleria#service",
+      "name": "Cartelería y Letras Corpóreas",
+      "serviceType": "Cartelería y letras corpóreas",
+      "description": "Fabricamos letras corpóreas, marquesinas, carteles salientes y tótems con iluminación LED. Diseño, fabricación e instalación en CABA y todo el país.",
+      "url": "https://visione.com.ar/soluciones/carteleria",
+      "image": "https://visione.com.ar/og/carteleria.jpg",
+      "provider": { "@id": "https://visione.com.ar/#empresa" },
+      "areaServed": { "@type": "Country", "name": "Argentina" }
+    },
+    {
+      "@type": "Service",
+      "@id": "https://visione.com.ar/soluciones/grafica#service",
+      "name": "Gráfica Corporativa y Vinilos",
+      "serviceType": "Gráfica corporativa y vinilos",
+      "description": "Impresión digital de alta calidad, vinilos decorativos, rotulación de vehículos y gráfica corporativa para empresas y locales.",
+      "url": "https://visione.com.ar/soluciones/grafica",
+      "image": "https://visione.com.ar/og/grafica.jpg",
+      "provider": { "@id": "https://visione.com.ar/#empresa" },
+      "areaServed": { "@type": "Country", "name": "Argentina" }
+    },
+    {
+      "@type": "Service",
+      "@id": "https://visione.com.ar/soluciones/revestimientos#service",
+      "name": "Revestimientos de Frentes en ACM",
+      "serviceType": "Revestimientos de frentes",
+      "description": "Revestimientos de frentes y edificios en aluminio compuesto (ACM) y chapa plegada o calada.",
+      "url": "https://visione.com.ar/soluciones/revestimientos",
+      "image": "https://visione.com.ar/og/revestimientos.jpg",
+      "provider": { "@id": "https://visione.com.ar/#empresa" },
+      "areaServed": { "@type": "Country", "name": "Argentina" }
+    }
+  ]
+}

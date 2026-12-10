@@ -1,0 +1,8 @@
+{"supplementary":{"visual_mobile":{"viewport":"375x812","horizontal_scroll":false,"primary_cta_above_fold":{"home":true,"carteleria":true,"contacto":"form_below_fold"},"whatsapp_fab":true,"touch_targets":{"method":"estimated_from_screenshots","cta":"~211x48 ok","fab":"~56x56 ok","carousel_dots":"~7px fail 2.5.8","hamburger":"unverified"}}},
+"findings":[
+{"severity":"medium","page":"/soluciones/carteleria","viewport":"mobile","issue":"Hero background image not rendered; broken image icon top-left, empty dark hero"},
+{"severity":"low","page":"/","viewport":"mobile","issue":"Carousel dots ~7px, below WCAG 2.2 AA 24px target size"},
+{"severity":"low","page":"/contacto","issue":"Placeholder 'Ej: Martin Rodriguez' shows replacement glyph (encoding/font)"},
+{"severity":"low","page":"/soluciones/carteleria","viewport":"mobile","issue":"CTA label differs from desktop; WhatsApp FAB overlaps heading text"},
+{"severity":"info","page":"/","issue":"CTA 'Solicitar cotizacion' does not mention WhatsApp; H1 is brand claim not service keyword"}],
+"screenshots":["screenshots/home_desktop.png","screenshots/home_mobile.png","screenshots/carteleria_desktop.png","screenshots/carteleria_mobile.png","screenshots/contacto_desktop.png","screenshots/contacto_mobile.png"],"sandbox":"not reported"}

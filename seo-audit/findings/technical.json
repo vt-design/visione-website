@@ -1,0 +1,12 @@
+{"category":"Technical SEO","score":38,"findings":[
+{"id":"dead-host-canonical","severity":"Critical","evidence":"canonical/hreflang/og:url/sitemap/robots/llms/JSON-LD use euphonious-biscochitos-aa2e71.netlify.app (404)","code":["src/app/seo.ts:5","index.html:17-19,42,54-59","scripts/prerender.mjs:71","public/robots.txt:20","public/sitemap.xml:4-40","public/llms.txt:7-28"],"fix":"Replace host with https://visione.com.ar via a single constant; redeploy; resubmit sitemap"},
+{"id":"filtro-param-urls","severity":"High","evidence":"?filtro=* returns 200, canonical->/proyectos (wrong host); 4 duplicate titles/descriptions in crawl","fix":"Fix host so canonical consolidates; keep out of sitemap"},
+{"id":"security-headers-missing","severity":"High","evidence":"Only HSTS max-age=31536000; no CSP, XCTO, XFO, Referrer-Policy, Permissions-Policy","code":["netlify.toml"],"fix":"Add [[headers]] block"},
+{"id":"hreflang-no-self","severity":"Medium","evidence":"es-AR/x-default point off-site","fix":"Fix host or remove"},
+{"id":"images-missing-dimensions","severity":"Medium","evidence":"68/70 images lack width/height","fix":"Add dimensions (eager loading is intentional)"},
+{"id":"www-http-two-hops","severity":"Medium","evidence":"http://www -> https://www -> https://apex","fix":"Netlify domain settings"},
+{"id":"404-check-canonical","severity":"Medium","evidence":"404 returns correct status with noindex; verify no canonical on template","fix":"Confirm in dist/404.html"},
+{"id":"trailing-slash","severity":"Low","evidence":"/proyectos/ 301 -> /proyectos","fix":"none"},
+{"id":"hsts-weak","severity":"Low","evidence":"no includeSubDomains/preload","fix":"Extend HSTS"},
+{"id":"sitemap-meta","severity":"Low","evidence":"changefreq/priority ignored; uniform lastmod","fix":"Real lastmod"}
+]}

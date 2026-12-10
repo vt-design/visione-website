@@ -1,0 +1,12 @@
+{
+  "schema_structured_data": {
+    "detected": [{"type":"LocalBusiness","format":"JSON-LD","pages":8,"source":"index.html:50-77"}],
+    "errors": [
+      {"severity":"critical","issue":"@id/url/logo/image on dead netlify domain","where":"index.html:54,57,58,59"},
+      {"severity":"high","issue":"canonical/hreflang/og urls on dead domain","where":"index.html:17-19,36-37,42,47"},
+      {"severity":"medium","issue":"generic type, no sameAs/WebSite/Service/BreadcrumbList; identical block on every page"}
+    ],
+    "fixes": ["fixes/01-organization-schema.jsonld","fixes/02-service-schema.jsonld","fixes/03-breadcrumb-templates.jsonld"]
+  },
+  "unconfirmed_facts": ["geo","foundingDate","legalName/taxID","priceRange","aggregateRating/review","postalCode","extra sameAs (LinkedIn/YouTube/GBP)","weekend hours/exceptions","Instagram/Facebook handles still active"]
+}

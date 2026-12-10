@@ -1,0 +1,23 @@
+{"geo_score":46,"dimensions":{"citability":12,"structural_readability":13,"multi_modal":8,"authority_brand":5,"technical_accessibility":8},
+"ai_crawlers":{"OAI-SearchBot":"allowed","PerplexityBot":"allowed","Claude-SearchBot":"allowed_by_wildcard_not_explicit","GPTBot":"allowed_training","ClaudeBot":"allowed_training","Google-Extended":"allowed_training_grounding","Applebot-Extended":"unlisted_allowed"},
+"llms_txt":{"present":true,"llms_full_present":true,"status":"well-formed but all URLs point to dead netlify host euphonious-biscochitos-aa2e71.netlify.app"},
+"critical":"canonical, hreflang, JSON-LD, sitemap, robots Sitemap, llms.txt, ard.json all reference netlify host instead of visione.com.ar",
+"assistant_visibility":{"source":"Search & Entity Grounding Check (WebSearch Proxy)","recheck_date":"2027-01-09","queries":[
+{"query":"Visione Publicidad Buenos Aires","query_type":"brand","appeared":"No","domain_cited":"No","sources_cited":["indicadores.ar/empresa/30716146940","boletinoficial.gob.ar"],"factual_errors":"registry address Talcahuano 833 vs site Triunvirato 3686; match TO CONFIRM"},
+{"query":"visione.com.ar","query_type":"brand","appeared":"No","domain_cited":"No","sources_cited":["indicadores.ar","mercadolibre.com.ar"],"factual_errors":"none"},
+{"query":"letras corpóreas CABA","query_type":"category","appeared":"No","domain_cited":"No","sources_cited":["mercadolibre.com.ar"],"factual_errors":"none"},
+{"query":"revestimiento ACM frentes Buenos Aires","query_type":"category","appeared":"No","domain_cited":"No","sources_cited":["buenosaires.gob.ar","sika.com"],"factual_errors":"none"},
+{"query":"marquesinas Buenos Aires empresa","query_type":"category","appeared":"No","domain_cited":"No","sources_cited":["indicadores.ar","arqa.com","interempresas.net"],"factual_errors":"none"}]},
+"offsite_entity":{"matrix":[
+{"platform":"GBP","url":"TO CONFIRM","links_to_site":"TO CONFIRM","name_match":"TO CONFIRM","facts_status":"TO CONFIRM"},
+{"platform":"Instagram","url":"TO CONFIRM","links_to_site":"TO CONFIRM","name_match":"TO CONFIRM","facts_status":"TO CONFIRM"},
+{"platform":"Facebook","url":"TO CONFIRM","links_to_site":"TO CONFIRM","name_match":"TO CONFIRM","facts_status":"TO CONFIRM"},
+{"platform":"LinkedIn","url":"TO CONFIRM","links_to_site":"TO CONFIRM","name_match":"TO CONFIRM","facts_status":"TO CONFIRM"},
+{"platform":"indicadores.ar","url":"https://indicadores.ar/empresa/30716146940","links_to_site":"No","name_match":"Yes","facts_status":"address differs (Talcahuano 833)"}],
+"fact_contradictions":["registry address Talcahuano 833 vs Av. Triunvirato 3686","on-site entity URLs on netlify host vs visione.com.ar"]},
+"top_changes":[
+{"change":"Replace netlify host with visione.com.ar everywhere","surface":"Codebase/CMS","effort":"30-60 min"},
+{"change":"Claim/optimize Google Business Profile with matching NAP","surface":"Off-Site Accounts","effort":"1-2 h"},
+{"change":"Create/link social profiles and add verified sameAs","surface":"Off-Site Accounts + Codebase","effort":"2-3 h"},
+{"change":"Rich JSON-LD + Spanish FAQ/answer blocks on solution pages","surface":"Codebase/CMS","effort":"4-6 h"},
+{"change":"Resolve registry address discrepancy; directory listings; explicit Claude-SearchBot rule","surface":"Off-Site Accounts","effort":"2 h"}]}

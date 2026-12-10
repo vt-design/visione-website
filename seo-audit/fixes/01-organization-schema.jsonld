@@ -1,0 +1,47 @@
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": ["LocalBusiness", "HomeAndConstructionBusiness"],
+      "@id": "https://visione.com.ar/#empresa",
+      "name": "Visione Publicidad",
+      "description": "Cartelería, letras corpóreas, marquesinas, revestimientos de frentes y gráfica corporativa. Diseño, fabricación e instalación.",
+      "url": "https://visione.com.ar/",
+      "logo": {
+        "@type": "ImageObject",
+        "url": "https://visione.com.ar/images/logos/logo-visione-compuesto.png"
+      },
+      "image": "https://visione.com.ar/images/imagen-hero-1-uca.webp",
+      "telephone": "+5491148897180",
+      "email": "info@visione.com.ar",
+      "address": {
+        "@type": "PostalAddress",
+        "streetAddress": "Av. Triunvirato 3686",
+        "addressLocality": "Ciudad Autónoma de Buenos Aires",
+        "addressRegion": "CABA",
+        "addressCountry": "AR"
+      },
+      "areaServed": { "@type": "Country", "name": "Argentina" },
+      "openingHoursSpecification": [
+        {
+          "@type": "OpeningHoursSpecification",
+          "dayOfWeek": ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday"],
+          "opens": "10:00",
+          "closes": "17:00"
+        }
+      ],
+      "sameAs": [
+        "https://www.instagram.com/visione.publicidad/",
+        "https://www.facebook.com/VisionePublicidad"
+      ]
+    },
+    {
+      "@type": "WebSite",
+      "@id": "https://visione.com.ar/#website",
+      "url": "https://visione.com.ar/",
+      "name": "Visione Publicidad",
+      "inLanguage": "es-AR",
+      "publisher": { "@id": "https://visione.com.ar/#empresa" }
+    }
+  ]
+}

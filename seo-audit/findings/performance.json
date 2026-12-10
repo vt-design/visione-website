@@ -1,0 +1,15 @@
+{"category":"Performance","method":"playwright-lab, 3 cold runs, medians; mobile=4x CPU + 150ms RTT + 1.6Mbps (approx, not Lighthouse)","score":null,"field_data":null,
+"cwv":{"lcp":"mobile home median 5256ms (3400-7968) fail/volatile; proyectos mobile 2512; carteleria mobile 1976; desktop all <=656","cls":"pass: 0 on all pages/profiles","inp_proxy_tbt":"pass: mobile 11-34ms median, desktop 0; max longtask 112ms"},
+"pages":{
+"mobile /":{"lcp_ms":5256,"lcp_range":[3400,7968],"cls":0,"tbt_ms":19,"fcp_ms":2908,"requests":42,"transfer_kb":1110,"imgs":70,"imgs_no_wh":68,"lazy":0,"lcp_el":"hero img imagen-hero-1-uca.webp"},
+"mobile /proyectos":{"lcp_ms":2512,"cls":0,"tbt_ms":34,"requests":19,"transfer_kb":823,"imgs":12,"imgs_no_wh":1,"lcp_el":"p text"},
+"mobile /soluciones/carteleria":{"lcp_ms":1976,"cls":0,"tbt_ms":11,"requests":28,"transfer_kb":575,"imgs":7,"imgs_no_wh":6,"lcp_el":"img carteleria-foto-principal.webp"},
+"desktop /":{"lcp_ms":292,"cls":0,"tbt_ms":0,"requests":42,"transfer_kb":1110},
+"desktop /proyectos":{"lcp_ms":592,"cls":0,"tbt_ms":0,"requests":30,"transfer_kb":800},
+"desktop /soluciones/carteleria":{"lcp_ms":272,"cls":0,"tbt_ms":0,"requests":28,"transfer_kb":1714}},
+"issues":[
+{"severity":"high","text":"Mobile home LCP median 5.3s (>4s) with hero competing against 36 eager images; hero not preloaded as image","tradeoff":"result of intentional eager loading"},
+{"severity":"low","text":"68/70 home imgs lack width/height but CLS=0 (CSS reserves space)"},
+{"severity":"low","text":"Images served with max-age=0,must-revalidate (hero checked)"}],
+"recommendations":["Add <link rel=preload as=image imagesrcset imagesizes fetchpriority=high> for hero in prerendered head","Set fetchpriority=low on below-fold eager images to keep eager loading but protect LCP","Long immutable cache for fingerprinted images","Verify with CrUX/PSI when quota or API key available"],
+"limitations":["no Lighthouse score","no field data","throttling is approximation","desktop unthrottled network"]}

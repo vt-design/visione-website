@@ -1,0 +1,13 @@
+{"category":"Local SEO","score":46,"business_type":"hybrid","vertical":"commercial signage (home services variant)",
+"dimensions":{"gbp_signals":{"score":12,"max":25},"reviews":{"score":9,"max":20},"local_on_page":{"score":9,"max":20},"nap_citations":{"score":8,"max":15},"local_schema":{"score":4,"max":10},"local_links":{"score":4,"max":10}},
+"nap":{"name":"Visione Publicidad","address":"Av. Triunvirato 3686, CABA, Argentina","phone":"+5491148897180","hours":"Mon-Fri 10:00-17:00","consistent":true,"postal_code":"missing (TO CONFIRM)"},
+"findings":[
+{"severity":"critical","item":"Canonical, og:url, sitemap, robots, llms.txt and JSON-LD URLs use euphonious-biscochitos-aa2e71.netlify.app instead of visione.com.ar"},
+{"severity":"critical","item":"GBP not verifiable; primary category, reviews, rating unknown (no paid data)"},
+{"severity":"high","item":"JSON-LD missing geo, hasMap, sameAs, postalCode, priceRange, contactPoint; generic LocalBusiness"},
+{"severity":"high","item":"No dedicated per-service pages; no neighbourhood/area content"},
+{"severity":"high","item":"3 on-site testimonials, no rating/count/source/link; no GBP review link"},
+{"severity":"medium","item":"Maps embed only on contact page; no directions/GBP link; social links only on contact page as JS buttons"},
+{"severity":"medium","item":"Phone is WhatsApp mobile only, no tel: link"},
+{"severity":"medium","item":"Neighbourhood Villa Urquiza/Villa Ortuzar TO CONFIRM; pin approx -34.58203,-58.47591 from embed"}],
+"limitations":"No DataForSEO/Maps API; citations, GBP data and review metrics not assessed."}

@@ -1,0 +1,24 @@
+{
+ "content_quality": {"score": 58, "eeat": {"experience": 11, "expertise": 12, "authoritativeness": 9, "trustworthiness": 20, "weighted": 52},
+  "content_quality_py": {"filler_score": 0, "ai_pattern_score": 0, "pages": {"/": {"overall": 90, "density": 0.945, "repetition": 6, "flags": ["thin-content"]}, "/soluciones/carteleria": {"overall": 79, "density": 0.482, "repetition": 13, "flags": []}, "/soluciones/revestimientos": {"overall": 88, "flags": ["thin-content"]}, "/soluciones/grafica": {"overall": 91, "flags": ["thin-content"]}, "/sobre-nosotros": {"overall": 91, "flags": []}, "/contacto": {"overall": 89, "flags": ["thin-content"]}}},
+  "metadata_template_py": {"site_risk": "low", "templated_ratio": 0, "shared_cta_phrases": {}, "flags": ["brand_suffix_in_description on /proyectos (GalleryPage.tsx:113)"]},
+  "word_counts": {"/": 231, "/soluciones/carteleria": 324, "/soluciones/revestimientos": 160, "/soluciones/grafica": 144, "/sobre-nosotros": 249, "/contacto": 129, "/proyectos": 69},
+  "ai_citation_readiness": 45},
+ "findings": [
+  {"id": "C1", "severity": "critical", "issue": "canonical/hreflang/og/JSON-LD point to euphonious-biscochitos-aa2e71.netlify.app on all pages", "evidence": "index.html:17-19,36-59; src/app/seo.ts:5"},
+  {"id": "H1", "severity": "high", "issue": "Home H1 has no service/location keyword and rotates with carousel", "evidence": "Home.tsx:30,45,56,169"},
+  {"id": "T1", "severity": "high", "issue": "Thin service pages (144-324 words), no FAQ, no case studies"},
+  {"id": "T2", "severity": "medium", "issue": "Typos: 'Chapa galuanizada' (servicios.json:122), 'Corporeos', 'acrilico', 'contínuo'"},
+  {"id": "P1", "severity": "medium", "issue": "Little proof: 1 testimonial, 3 before/after, no reviews/logos"},
+  {"id": "L1", "severity": "medium", "issue": "No local-intent body copy beyond CABA in title/meta"},
+  {"id": "M1", "severity": "low", "issue": "Gallery meta repeats brand in description; filter URLs share title/desc/H1 (canonicalize to /proyectos)"}
+ ],
+ "fact_contradictions": [
+  {"status": "TO_CONFIRM", "claim": "Más de 25 años de experiencia (Home.tsx:30; sobre-nosotros)", "conflict": "Public registry shows SRL incorporated 2018; may reflect founders' experience or predecessor business. A homepage testimonial cites work with Visione since 2009.", "action": "Confirm with owner; reword as trayectoria/fundadores if applicable. Not asserted as false."},
+  {"status": "TO_CONFIRM", "claim": "+1200 obras entregadas; 100% fabricación propia", "conflict": "No verifiable list on site", "action": "Owner to substantiate"},
+  {"status": "minor", "claim": "Naming: Visione vs Visione Publicidad; Corpóreos vs Corporeos", "action": "Normalize"}
+ ],
+ "consistent_nap": {"address": "Av. Triunvirato 3686, CABA", "phone": "+54 9 11 4889 7180", "email": "info@visione.com.ar", "hours": "Lun-Vie 10-17"},
+ "fixes_csv": "fixes/04-titles-and-descriptions.csv",
+ "sandbox_note": "No rendering performed; cached raw/ HTML used."
+}
