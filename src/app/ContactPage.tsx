@@ -1,9 +1,10 @@
-import React, { useState } from "react";
+import React, { useEffect, useState } from "react";
+import { useSearchParams } from "react-router-dom";
 import { Navbar } from "./components/Navbar";
 import { Footer } from "./components/Footer";
 import { Button } from "./components/ui/button";
 import { pageJsonLd, usePageMeta } from "./seo";
-import { LazyMap } from "./components/LazyMap";
+import { MapEmbed } from "./components/MapEmbed";
 import { buildWhatsAppQuoteUrl } from "./contacto";
 import {
   Mail,
@@ -47,6 +48,13 @@ export default function ContactPage() {
   const [ubicacion, setUbicacion] = useState("");
   const [consulta, setConsulta] = useState("");
   const [servicio, setServicio] = useState("Cartelería");
+  // Llegando desde una página de servicio (?servicio=…), el servicio ya viene elegido.
+  // Se aplica después de cargar para no chocar con el HTML prerenderizado.
+  const [searchParams] = useSearchParams();
+  useEffect(() => {
+    const elegido = searchParams.get("servicio");
+    if (elegido && ["Revestimientos", "Cartelería y Corpóreos", "Gráfica corporativa", "Proyecto Integral"].includes(elegido)) setServicio(elegido);
+  }, [searchParams]);
   const [iluminado, setIluminado] = useState("no");
   const [submitted, setSubmitted] = useState(false);
 
@@ -296,7 +304,7 @@ export default function ContactPage() {
           </div>
 
           <div className="w-full h-80 md:h-96 bg-card p-2 border border-border rounded-sm shadow-lg overflow-hidden">
-            <LazyMap
+            <MapEmbed
               title="Ubicación Visione Buenos Aires"
               src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3284.874776774225!2d-58.47590652409925!3d-34.58203495635373!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x95bcb6728626288b%3A0xbadc5a9c36254ab4!2sVisione%20Publicidad!5e0!3m2!1sen!2sar!4v1790878845736!5m2!1sen!2sar"
               className="block w-full h-full border-0"

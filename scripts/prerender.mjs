@@ -11,6 +11,7 @@ const dist = path.join(root, "dist");
 const { render } = await import(pathToFileURL(path.join(root, "dist-ssr", "entry-server.js")).href);
 
 const servicios = JSON.parse(fs.readFileSync(path.join(root, "src", "data", "servicios.json"), "utf8"));
+const subservicios = JSON.parse(fs.readFileSync(path.join(root, "src", "data", "subservicios.json"), "utf8"));
 
 const ROUTES = [
   "/",
@@ -18,6 +19,7 @@ const ROUTES = [
   "/proyectos",
   "/contacto",
   ...Object.keys(servicios).map((s) => `/soluciones/${s}`),
+  ...Object.keys(subservicios).map((s) => `/soluciones/${s}`),
 ];
 
 const template = fs.readFileSync(path.join(dist, "index.html"), "utf8");

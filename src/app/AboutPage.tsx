@@ -1,7 +1,7 @@
 import React from "react";
 import { Navbar } from "./components/Navbar";
 import { Footer } from "./components/Footer";
-import { LazyMap } from "./components/LazyMap";
+import { MapEmbed } from "./components/MapEmbed";
 import { BeforeAfterSection } from "./components/BeforeAfterSection";
 import { pageJsonLd, usePageMeta } from "./seo";
 
@@ -118,7 +118,7 @@ export default function AboutPage() {
             <div className="w-full md:w-1/2 space-y-3">
               <div className="w-full h-80 md:h-[450px] bg-card p-2 border border-border rounded-sm shadow-lg">
                 <div className="h-full w-full overflow-hidden">
-                  <LazyMap
+                  <MapEmbed
                     src="https://www.google.com/maps/d/u/0/embed?mid=1MP0qcM-3oQDCOtZi3wZlhjfeA3FFf1g&ehbc=2E312F&noprof=1"
                     title="Mapa de proyectos realizados por Visione en Argentina"
                     className="-mt-[70px] h-[calc(100%+70px)] w-full border-0"

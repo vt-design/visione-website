@@ -10,14 +10,17 @@ import { takeServerMeta, type PageMeta } from "./app/seo";
 
 export function render(url: string): Promise<{ html: string; meta: PageMeta | null }> {
   return new Promise((resolve, reject) => {
-    let html = "";
+    // Se juntan los bytes y se decodifican al final. React 18 deja a veces un byte
+    // nulo cuando una letra acentuada cae justo en el borde de su búfer de 2 KB:
+    // se quita, porque nunca es parte de un HTML válido.
+    const chunks: Buffer[] = [];
     const sink = new Writable({
       write(chunk, _encoding, callback) {
-        html += chunk.toString();
+        chunks.push(Buffer.isBuffer(chunk) ? chunk : Buffer.from(chunk));
         callback();
       },
       final(callback) {
-        resolve({ html, meta: takeServerMeta() });
+        resolve({ html: Buffer.concat(chunks).toString("utf8").replace(/\0/g, ""), meta: takeServerMeta() });
         callback();
       },
     });

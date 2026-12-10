@@ -18,7 +18,8 @@
           "/images/soluciones/carteleria/carteleria-letras3.webp",
           "/images/soluciones/carteleria/carteleria-letras4.webp"
         ],
-        "tag": "LETRAS Y LOGOS CORPORATIVOS"
+        "tag": "LETRAS Y LOGOS CORPORATIVOS",
+        "slug": "letras-corporeas"
       },
       {
         "title": "MARQUESINAS, CARTELES Y SALIENTES",
@@ -32,7 +33,8 @@
           "/images/soluciones/carteleria/foto-salientes-1.webp",
           "/images/soluciones/carteleria/foto-salientes-2.webp"
         ],
-        "tag": "MARQUESINA, CARTELES Y SALIENTES"
+        "tag": "MARQUESINA, CARTELES Y SALIENTES",
+        "slug": "marquesinas-y-carteles-salientes"
       },
       {
         "title": "GRAN FORMATO Y TOTEMS",
@@ -46,7 +48,8 @@
           "/images/soluciones/carteleria/carteleria-totem2.webp",
           "/images/soluciones/carteleria/carteleria-totem3.webp"
         ],
-        "tag": "GRAN FORMATO Y TOTEMS"
+        "tag": "GRAN FORMATO Y TOTEMS",
+        "slug": "totems-y-gran-formato"
       },
       {
         "title": "ILUMINACIÓN LED",
@@ -55,7 +58,8 @@
         "images": [
           "/images/soluciones/carteleria/carteleria-iluminacion1.webp"
         ],
-        "tag": "ILUMINACION"
+        "tag": "ILUMINACION",
+        "slug": "carteles-led"
       }
     ]
   },
@@ -75,7 +79,8 @@
           "/images/soluciones/grafica/foto-grafica-1.webp",
           "/images/soluciones/grafica/foto-grafica-6.webp"
         ],
-        "tag": "FLOTAS & VEHÍCULOS"
+        "tag": "FLOTAS & VEHÍCULOS",
+        "slug": "ploteo-de-vehiculos"
       },
       {
         "title": "Vinilos Decorativos & Esmerilados",
@@ -86,7 +91,8 @@
           "/images/soluciones/grafica/foto-grafica-4.webp",
           "/images/soluciones/grafica/foto-grafica-8.webp"
         ],
-        "tag": "OFICINAS & VIDRIERAS"
+        "tag": "OFICINAS & VIDRIERAS",
+        "slug": "vinilos-y-esmerilados"
       },
       {
         "title": "Impresión Gigantografía Gran Formato",
@@ -97,7 +103,8 @@
           "/images/soluciones/grafica/foto-grafica-5.webp",
           "/images/soluciones/grafica/foto-grafica-7.webp"
         ],
-        "tag": "IMPRESIÓN GIGANTE"
+        "tag": "IMPRESIÓN GIGANTE",
+        "slug": "gigantografias"
       }
     ]
   },
@@ -119,7 +126,8 @@
           "/images/soluciones/revestimientos/foto-acm-3.webp",
           "/images/soluciones/revestimientos/foto-acm-4.webp"
         ],
-        "tag": "FACHADAS ACM"
+        "tag": "FACHADAS ACM",
+        "slug": "revestimiento-acm"
       },
       {
         "title": "Chapa galvanizada",
@@ -129,7 +137,8 @@
           "/images/soluciones/revestimientos/foto-chapa-1.webp",
           "/images/soluciones/revestimientos/foto-chapa-2.webp"
         ],
-        "tag": "CHAPA GALVANIZADA"
+        "tag": "CHAPA GALVANIZADA",
+        "slug": "revestimiento-chapa"
       }
     ]
   }

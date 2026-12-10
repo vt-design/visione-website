@@ -1,4 +1,4 @@
-import React, { useState } from "react"
+import React, { lazy, useState } from "react"
 import { Navbar } from "./Navbar"
 import { Footer } from "./Footer"
 import { ArrowLeft, ArrowRight } from "lucide-react"
@@ -8,13 +8,16 @@ import { LazyImg, usePreloadImages } from "./LazyImg"
 import { SITE_URL, usePageMeta } from "../seo"
 import servicePageData from "@/data/servicios.json"
 
+// Páginas de detalle (/soluciones/letras-corporeas…): se descargan sólo al abrirlas.
+const SubServicePage = lazy(() => import("./SubServicePage"))
+
 type PhotoCarouselProps = {
   images: string[]
   initialImage: string
   title: string
 }
 
-function PhotoCarousel({ images, initialImage, title }: PhotoCarouselProps) {
+export function PhotoCarousel({ images, initialImage, title }: PhotoCarouselProps) {
   const initialIndex = Math.max(images.indexOf(initialImage), 0)
   const [currentIndex, setCurrentIndex] = useState(initialIndex)
   const hasMultipleImages = images.length > 1
@@ -88,7 +91,7 @@ function PhotoCarousel({ images, initialImage, title }: PhotoCarouselProps) {
 }
 
 // Versiones más livianas del hero para pantallas chicas.
-function heroSrcSet(src: string) {
+export function heroSrcSet(src: string) {
   if (src.includes("images.unsplash.com")) {
     const at = (w: number) =>
       src.replace(/w=\d+/, `w=${w}`).replace(/h=\d+/, `h=${Math.round((w * 9) / 16)}`) + "&q=50" // se muestra al 35% de opacidad
@@ -112,13 +115,14 @@ type ServiceData = {
     image: string
     images?: string[]
     tag: string
+    slug?: string // página de detalle en /soluciones/<slug> (botón "Leer más")
   }[]
 }
 
 export function ServicePage() {
   const { servicio = "" } = useParams()
   const data = (servicePageData as Record<string, ServiceData>)[servicio]
-  if (!data) return <NotFoundPage />
+  if (!data) return <SubServicePage />
   return <ServicePageContent servicio={servicio} data={data} />
 }
 
@@ -250,7 +254,17 @@ function ServicePageContent({
                     <p className="text-base text-[#1a1c18]/80 leading-relaxed font-normal">
                       {item.description}
                     </p>
-                    <div className="pt-2">
+                    <div className="pt-2 flex flex-wrap items-center gap-x-8 gap-y-4">
+                      {item.slug && (
+                        <Link
+                          to={`/soluciones/${item.slug}`}
+                          onClick={() => window.scrollTo({ top: 0 })}
+                          className="group text-xs font-bold tracking-wider uppercase text-[#637f1d] hover:text-[#1a1c18] inline-flex items-center gap-2 border-b-2 border-[#637f1d] hover:border-[#1a1c18] pb-1 transition-colors cursor-pointer"
+                        >
+                          <span>Leer más</span>
+                          <ArrowRight size={14} className="group-hover:translate-x-1 transition-transform" />
+                        </Link>
+                      )}
                       <Link
                         to={`/proyectos?filtro=${servicio}`}
                         onClick={() => window.scrollTo({ top: 0 })}
