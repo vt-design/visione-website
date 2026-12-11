@@ -70,12 +70,13 @@ const FAQ: FaqItem[] = [
     a: "Sí. La Ley 2936 de Publicidad Exterior regula todos los anuncios que se ven desde el espacio público, incluidos los carteles frontales, salientes, toldos y marquesinas del propio local. El permiso se puede tramitar junto con el permiso de obra o la habilitación del local, o por separado.",
   },
   {
-    q: "¿Cuánto tarda en salir el permiso?",
-    a: "La Ley 2936 fija que la oficina tiene 20 días hábiles para revisar la documentación y pedir lo que falte, y que la resolución debe llegar en un plazo de hasta 60 días hábiles desde que el expediente se inicia con la documentación completa.",
+    q: "¿Ustedes se encargan del permiso?",
+    a: "Trabajamos con un asesor externo especializado en permisos de publicidad exterior, que puede hacer el trámite si lo necesitás. Nosotros le pasamos el diseño, las medidas y la documentación técnica del cartel.",
+    link: { to: "/contacto", label: "Consultar por un proyecto" },
   },
   {
-    q: "¿Cuánto dura el permiso de una marquesina?",
-    a: "Cinco años desde que se otorga. Las marquesinas sí tienen ese plazo de vigencia (a diferencia de los carteles frontales, salientes y toldos del propio local, que la ley exceptúa), y la prórroga se pide al menos 30 días hábiles antes del vencimiento.",
+    q: "¿Cuánto tarda en salir el permiso?",
+    a: "Depende del tipo de cartel, la zona y la documentación. Los plazos y requisitos los fija el Gobierno de la Ciudad y pueden cambiar, así que conviene consultarlos al iniciar el trámite. Si el frente está en un Área de Protección Histórica, se suma la revisión patrimonial.",
   },
   {
     q: "¿Qué carteles se permiten en un Área de Protección Histórica (APH)?",
@@ -104,12 +105,12 @@ function guideJsonLd() {
         "@id": `${url}#article`,
         headline: "Permisos para carteles, salientes y marquesinas en la Ciudad de Buenos Aires (Ley 2936)",
         description:
-          "Qué permite la Ley 2936 de Publicidad Exterior de CABA para carteles frontales, salientes, toldos y marquesinas: medidas, zonas, trámite y vigencia.",
+          "Qué permite la Ley 2936 de Publicidad Exterior de CABA para carteles frontales, salientes, toldos y marquesinas: medidas, zonas y qué pide el trámite.",
         inLanguage: "es-AR",
         url,
         image: cld(HERO, 1200),
         datePublished: "2026-12-10",
-        dateModified: "2026-12-10",
+        dateModified: "2026-12-11",
         author: { "@id": `${SITE_URL}/#empresa` },
         publisher: { "@id": `${SITE_URL}/#empresa` },
         about: { "@type": "Legislation", name: "Ley 2936 de Publicidad Exterior de la Ciudad de Buenos Aires", url: LAW_URL },
@@ -141,7 +142,7 @@ export default function GuidePermisosPage() {
   usePageMeta({
     title: "Permisos para carteles y marquesinas en CABA (Ley 2936) | Visione",
     description:
-      "Guía de la Ley 2936 de CABA: medidas de carteles frontales, salientes y marquesinas, en qué zonas se permiten, cómo se tramita el permiso y cuánto dura.",
+      "Guía de la Ley 2936 de CABA: medidas de carteles frontales, salientes y marquesinas, en qué zonas se permiten y qué hace falta para el permiso.",
     path: PATH,
     image: "/og/carteleria.jpg",
     imageAlt: TITLE,
@@ -232,23 +233,18 @@ export default function GuidePermisosPage() {
           <section className="py-24 px-6 md:px-12">
             <Prose title="Cómo se tramita el permiso">
               <p>
-                La solicitud se presenta ante el Gobierno de la Ciudad con la documentación que pide la ley: planos y
-                fotos del frente, datos del titular, permiso del propietario del inmueble y, cuando la instalación
-                requiere permiso de obra, una póliza de seguro de responsabilidad civil que cubra el montaje, la
-                permanencia y el desmonte del cartel. La ley establece que
-                la solicitud se tramita por TAD (Trámites a Distancia), la plataforma online de la Ciudad.
+                La solicitud se presenta online ante el Gobierno de la Ciudad. En general se pide la documentación del
+                cartel (planos, medidas y fotos del frente), los datos del titular y la conformidad del propietario del
+                inmueble. Cuando la instalación requiere permiso de obra, la ley también exige un seguro de
+                responsabilidad civil. En las Áreas de Protección Histórica se suma la revisión patrimonial.
               </p>
               <p>
-                Según la ley, la oficina tiene 20 días hábiles para revisar la documentación y pedir lo que falte (el
-                solicitante tiene 15 días hábiles para completarla), y la resolución debe llegar en un plazo de hasta 60
-                días hábiles desde que el expediente se inicia con la documentación completa. En las Áreas de Protección Histórica se suma el dictamen del Consejo Asesor de Asuntos
-                Patrimoniales, que es vinculante.
+                Los plazos, la documentación exacta y la vigencia del permiso los fija la Ciudad y se actualizan con el
+                tiempo, por eso no los detallamos acá: conviene confirmarlos al iniciar el trámite.
               </p>
               <p>
-                Las autorizaciones duran cinco años, salvo las de los carteles frontales, salientes y toldos del propio
-                local, que la ley exceptúa de ese plazo porque están ligadas a la actividad. La prórroga se pide al
-                menos 30 días hábiles antes del vencimiento, con fotos actualizadas y el certificado de un profesional
-                que confirme que la instalación sigue en condiciones.
+                En Visione trabajamos con un asesor externo especializado en permisos, que puede encargarse del trámite
+                si lo necesitás. Nosotros aportamos el diseño, las medidas y la documentación técnica del cartel.
               </p>
             </Prose>
           </section>

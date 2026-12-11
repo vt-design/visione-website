@@ -71,11 +71,6 @@ export function Footer() {
                 Contacto Directo
               </Link>
             </li>
-            <li>
-              <Link to="/guias/permisos-carteles-caba" onClick={handleNav} className="cursor-pointer hover:text-[#a5cd38] transition-colors">
-                Guía de Permisos en CABA
-              </Link>
-            </li>
           </ul>
         </div>
 
