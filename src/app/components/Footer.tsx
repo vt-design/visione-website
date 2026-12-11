@@ -105,6 +105,9 @@ export function Footer() {
             <a href="https://www.facebook.com/VisionePublicidad" target="_blank" rel="noopener noreferrer me" className="hover:text-[#a5cd38] transition-colors">
               Facebook
             </a>
+            <a href="https://www.youtube.com/@publicidadvisione" target="_blank" rel="noopener noreferrer me" className="hover:text-[#a5cd38] transition-colors">
+              YouTube
+            </a>
           </div>
         </div>
       </div>

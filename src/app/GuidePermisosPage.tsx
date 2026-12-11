@@ -88,6 +88,10 @@ const FAQ: FaqItem[] = [
     a: "La Ley 2936 usa los distritos del Código de Planeamiento Urbano (R1, R2, C, E, I, AE, APH) y asimila a ellos las zonas especiales. Como la normativa urbanística de la Ciudad se actualizó, conviene confirmar la zona de cada dirección con el Gobierno de la Ciudad antes de diseñar el cartel.",
   },
   {
+    q: "¿Visione se encarga del trámite del permiso?",
+    a: "Sí, si lo necesitás. Diseñamos el cartel teniendo en cuenta las medidas que admite la Ley 2936 para tu zona, y el trámite del permiso lo gestiona un asesor externo con el que trabajamos.",
+  },
+  {
     q: "¿Hace falta un seguro?",
     a: "Sí. Cuando la instalación requiere permiso de obra, la ley exige presentar una póliza de responsabilidad civil que cubra daños a personas o cosas durante el montaje, la permanencia y el desmonte del cartel.",
   },
