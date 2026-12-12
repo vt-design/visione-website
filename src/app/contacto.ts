@@ -9,7 +9,7 @@ export const CONTACT_INFO = {
   email: "info@visione.com.ar",
   hours: "Lunes a viernes, 10:00 a 17:00 hs",
   areaServed: "Todo el país (Argentina)",
-  mapsUrl: "https://www.google.com/maps/search/?api=1&query=Av.+Triunvirato+3686,+CABA",
+  mapsUrl: "https://maps.google.com/?cid=13464736612900752052",
 };
 
 export type QuoteRequest = {

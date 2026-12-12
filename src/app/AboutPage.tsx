@@ -119,7 +119,7 @@ export default function AboutPage() {
               <div className="w-full h-80 md:h-[450px] bg-card p-2 border border-border rounded-sm shadow-lg">
                 <div className="h-full w-full overflow-hidden">
                   <MapEmbed
-                    src="https://www.google.com/maps/d/u/0/embed?mid=1MP0qcM-3oQDCOtZi3wZlhjfeA3FFf1g&ehbc=2E312F&noprof=1"
+                    src="https://www.google.com/maps/d/embed?mid=1MP0qcM-3oQDCOtZi3wZlhjfeA3FFf1g&ehbc=2E312F&noprof=1&ll=-36.5,-63.5&z=4"
                     title="Mapa de proyectos realizados por Visione en Argentina"
                     className="-mt-[70px] h-[calc(100%+70px)] w-full border-0"
                   />

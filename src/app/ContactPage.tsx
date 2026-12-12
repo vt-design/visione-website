@@ -5,10 +5,11 @@ import { Footer } from "./components/Footer";
 import { Button } from "./components/ui/button";
 import { pageJsonLd, usePageMeta } from "./seo";
 import { MapEmbed } from "./components/MapEmbed";
-import { buildWhatsAppQuoteUrl } from "./contacto";
+import { buildWhatsAppQuoteUrl, CONTACT_INFO } from "./contacto";
 import {
   Mail,
   MapPin,
+  Phone,
   Clock,
   CheckCircle2,
   Instagram,
@@ -257,6 +258,17 @@ export default function ContactPage() {
                     <div>
                       <p className="font-bold text-white">Dirección</p>
                       <p>Av. Triunvirato 3686, CABA, Argentina</p>
+                      <a href={CONTACT_INFO.mapsUrl} target="_blank" rel="noopener noreferrer" className="inline-flex items-center gap-1 mt-1 font-semibold text-[#a5cd38] hover:text-white transition-colors">
+                        Cómo llegar <ArrowUpRight className="size-3" aria-hidden="true" />
+                      </a>
+                    </div>
+                  </div>
+
+                  <div className="flex items-start gap-3">
+                    <Phone size={18} className="text-[#a5cd38] shrink-0 mt-0.5" />
+                    <div>
+                      <p className="font-bold text-white">Teléfono y WhatsApp</p>
+                      <a href={CONTACT_INFO.whatsappUrl} target="_blank" rel="noopener noreferrer" className="hover:text-[#a5cd38] transition-colors">{CONTACT_INFO.whatsapp}</a>
                     </div>
                   </div>
 
@@ -264,7 +276,7 @@ export default function ContactPage() {
                     <Mail size={18} className="text-[#a5cd38] shrink-0 mt-0.5" />
                     <div>
                       <p className="font-bold text-white">Correo Electrónico</p>
-                      <p>info@visione.com.ar</p>
+                      <a href={`mailto:${CONTACT_INFO.email}`} className="hover:text-[#a5cd38] transition-colors">{CONTACT_INFO.email}</a>
                     </div>
                   </div>
 

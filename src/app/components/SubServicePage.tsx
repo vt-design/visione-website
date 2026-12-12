@@ -194,7 +194,7 @@ function SubServiceContent({ slug, data }: { slug: string; data: SubServiceData 
                 ))}
               </div>
               <div className="w-full md:w-1/2 overflow-hidden rounded-sm border border-black/10 shadow-lg bg-white">
-                <PhotoCarousel images={carousel} initialImage={carousel[0]} title={title} />
+                <PhotoCarousel images={carousel} title={title} />
               </div>
             </div>
           </section>
@@ -315,7 +315,7 @@ function SubServiceContent({ slug, data }: { slug: string; data: SubServiceData 
                       className="group bg-white border border-black/10 rounded-sm overflow-hidden shadow-md hover:shadow-xl transition-all duration-300 flex flex-col cursor-pointer"
                     >
                       <div className="aspect-[4/3] overflow-hidden bg-black">
-                        <Photo src={r.heroImg} alt={r.title} widths={[400, 700, 1000]} sizes={imgSizes(related.length)} zoom />
+                        <Photo src={r.heroImg} alt={r.title} widths={[400, 600, 800]} sizes={imgSizes(related.length)} zoom />
                       </div>
                       <div className="p-6 flex items-center justify-between gap-4">
                         <h3 className="ff-display font-['Audiowide'] text-base font-bold uppercase">{r.title}</h3>

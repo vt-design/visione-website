@@ -14,13 +14,12 @@ const SubServicePage = lazy(() => import("./SubServicePage"))
 
 type PhotoCarouselProps = {
   images: string[]
-  initialImage: string
   title: string
 }
 
-export function PhotoCarousel({ images, initialImage, title }: PhotoCarouselProps) {
-  const initialIndex = Math.max(images.indexOf(initialImage), 0)
-  const [currentIndex, setCurrentIndex] = useState(initialIndex)
+// Siempre arranca en la primera foto de la lista.
+export function PhotoCarousel({ images, title }: PhotoCarouselProps) {
+  const [currentIndex, setCurrentIndex] = useState(0)
   const hasMultipleImages = images.length > 1
   usePreloadImages(images)
 
@@ -251,7 +250,6 @@ function ServicePageContent({
                   <div className="w-full md:w-1/2 overflow-hidden rounded-sm border border-black/10 shadow-lg bg-white">
                     <PhotoCarousel
                       images={item.images?.length ? item.images : serviceImages}
-                      initialImage={item.image}
                       title={item.title}
                     />
                   </div>

@@ -591,12 +591,17 @@ export default function PhotoMosaicSection() {
 
     useEffect(() => {
         if (!selectedProject) return;
+        // Al abrir un proyecto (foto 1) la tira de miniaturas vuelve al principio.
+        if (activePhotoIndex === 0) {
+            thumbnailRailRef.current?.scrollTo({ left: 0 });
+            return;
+        }
         thumbnailRailRef.current
             ?.querySelector<HTMLElement>('[aria-current="true"]')
             ?.scrollIntoView({
                 behavior: window.matchMedia("(prefers-reduced-motion: reduce)").matches ? "auto" : "smooth",
                 block: "nearest",
-                inline: "center",
+                inline: "nearest",
             });
     }, [activePhotoIndex, selectedProject]);
 
@@ -936,7 +941,7 @@ export default function PhotoMosaicSection() {
                                             aria-label={`Ver foto ${index + 1}: ${photo.alt}`}
                                             aria-current={index === activePhotoIndex ? "true" : undefined}
                                             onClick={() => setActivePhotoIndex(index)}
-                                            className="project-gallery-thumbnail h-20 w-28 shrink-0 snap-center overflow-hidden rounded-none border-2 border-transparent p-0 opacity-60 hover:border-white/55 hover:bg-transparent hover:opacity-100 aria-[current=true]:border-primary aria-[current=true]:opacity-100 sm:h-16 sm:w-24"
+                                            className="project-gallery-thumbnail h-20 w-28 shrink-0 snap-start overflow-hidden rounded-none border-2 border-transparent p-0 opacity-60 hover:border-white/55 hover:bg-transparent hover:opacity-100 aria-[current=true]:border-primary aria-[current=true]:opacity-100 sm:h-16 sm:w-24"
                                         >
                                             <img
                                                 src={photo.url}
