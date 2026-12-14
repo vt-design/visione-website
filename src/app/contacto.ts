@@ -5,7 +5,9 @@ export const CONTACT_INFO = {
   name: "Visione Publicidad",
   address: "Av. Triunvirato 3686, Ciudad Autónoma de Buenos Aires, Argentina",
   whatsapp: "+54 9 11 4889 7180",
-  whatsappUrl: `https://wa.me/${WHATSAPP_NUMBER}`,
+  // api.whatsapp.com en lugar de wa.me: la conversión de Google Ads (Tag Manager)
+  // solo cuenta los clics en enlaces que contienen "whatsapp.com".
+  whatsappUrl: `https://api.whatsapp.com/send?phone=${WHATSAPP_NUMBER}`,
   email: "info@visione.com.ar",
   hours: "Lunes a viernes, 10:00 a 17:00 hs",
   areaServed: "Todo el país (Argentina)",

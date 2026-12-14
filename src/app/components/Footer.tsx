@@ -1,5 +1,6 @@
 import React from "react";
 import { Link } from "react-router-dom";
+import { CONTACT_INFO } from "../contacto";
 
 export function Footer() {
   const handleNav = () => {
@@ -90,7 +91,7 @@ export function Footer() {
           </p>
           <div className="pt-1">
             <a
-              href="https://wa.me/5491148897180"
+              href={CONTACT_INFO.whatsappUrl}
               target="_blank"
               rel="noopener noreferrer"
               className="inline-flex items-center gap-2 text-sm text-[#a5cd38] hover:text-white transition-colors font-semibold"

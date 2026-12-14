@@ -1,7 +1,8 @@
+import { CONTACT_INFO } from "../contacto";
 import { Button } from "./ui/button";
 
 // Same business number used by the contact form and footer.
-const WHATSAPP_URL = "https://wa.me/5491148897180";
+const WHATSAPP_URL = CONTACT_INFO.whatsappUrl;
 
 export function FloatingWhatsApp() {
   return (

@@ -83,7 +83,7 @@
       },
       {
         "q": "¿Cuánto tardan en fabricar e instalar letras corpóreas?",
-        "a": "Los plazos varían según el trabajo: cuando un cliente necesita un cartel con urgencia, lo hemos resuelto en menos de una semana. Te confirmamos el plazo junto con el presupuesto."
+        "a": "El plazo de entrega habitual de las letras corpóreas es de 20 días. Puede variar según la cantidad de letras, el tamaño y la altura de la instalación. Si lo necesitás con urgencia, consultanos: hemos resuelto carteles en menos de una semana."
       },
       {
         "q": "¿Qué necesito para pedir un presupuesto de letras corpóreas?",
@@ -99,7 +99,7 @@
       },
       {
         "q": "¿Los trabajos tienen garantía?",
-        "a": "Sí. Todos nuestros trabajos tienen garantía. El plazo depende del tipo de trabajo, los materiales y la iluminación, y lo detallamos en cada presupuesto."
+        "a": "Sí. Las letras corpóreas y los carteles tienen 1 año de garantía."
       }
     ],
     "cards": {
@@ -283,7 +283,11 @@
       },
       {
         "q": "¿Cuánto tarda una marquesina o un cartel saliente?",
-        "a": "Los plazos varían según el trabajo: cuando un cliente necesita un cartel con urgencia, lo hemos resuelto en menos de una semana. Te confirmamos el plazo junto con el presupuesto."
+        "a": "El plazo de entrega habitual es de 20 días, tanto para una marquesina como para un cartel saliente. Puede variar según las medidas del frente y el tipo de iluminación. Si lo necesitás con urgencia, consultanos: hemos resuelto carteles en menos de una semana."
+      },
+      {
+        "q": "¿Qué garantía tienen las marquesinas y los carteles salientes?",
+        "a": "Tienen 1 año de garantía."
       },
       {
         "q": "¿Qué necesito para pedir un presupuesto de una marquesina o cartel saliente?",
@@ -541,7 +545,11 @@
       },
       {
         "q": "¿Cuánto tarda un cartel luminoso?",
-        "a": "Los plazos varían según el trabajo: cuando un cliente necesita un cartel con urgencia, lo hemos resuelto en menos de una semana. Te confirmamos el plazo junto con el presupuesto."
+        "a": "El plazo de entrega habitual de un cartel luminoso es de 20 días. Puede variar según el tamaño y el tipo de iluminación. Si lo necesitás con urgencia, consultanos: hemos resuelto carteles en menos de una semana."
+      },
+      {
+        "q": "¿Qué garantía tiene un cartel LED?",
+        "a": "Nuestros carteles luminosos tienen 1 año de garantía."
       },
       {
         "q": "¿Qué necesito para pedir un presupuesto de un cartel LED?",
@@ -1017,7 +1025,11 @@
       },
       {
         "q": "¿Cuánto tarda revestir un frente en ACM?",
-        "a": "Depende del tamaño de la superficie a revestir y de la complejidad del edificio. Un frente de local es mucho más rápido que una fachada completa con volúmenes o trabajos en altura. Te confirmamos el plazo junto con el presupuesto."
+        "a": "El plazo de entrega habitual de un revestimiento en ACM es de 30 días. Puede variar según el tamaño de la superficie a revestir y la complejidad del edificio: un frente de local es más rápido que una fachada completa con volúmenes o trabajos en altura. Te confirmamos el plazo junto con el presupuesto."
+      },
+      {
+        "q": "¿Qué garantía tiene el revestimiento en ACM?",
+        "a": "El revestimiento en ACM tiene 1 año de garantía."
       },
       {
         "q": "¿Se puede revestir en ACM sin demoler el frente existente?",
@@ -1114,7 +1126,11 @@
       },
       {
         "q": "¿Cuánto tarda un revestimiento en chapa?",
-        "a": "Depende del tamaño de la superficie a revestir y de la complejidad del edificio y del diseño. Te confirmamos el plazo junto con el presupuesto."
+        "a": "El plazo de entrega habitual de un revestimiento en chapa es de 30 días. Puede variar según el tamaño de la superficie a revestir y la complejidad del edificio y del diseño. Te confirmamos el plazo junto con el presupuesto."
+      },
+      {
+        "q": "¿Qué garantía tiene el revestimiento en chapa?",
+        "a": "El revestimiento en chapa tiene 1 año de garantía."
       },
       {
         "q": "¿Se puede iluminar un frente de chapa calada?",

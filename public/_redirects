@@ -1,3 +1,34 @@
+# Spam del hackeo de visionepublicidad.com.ar: direcciones "/?v=producto".
+# Tienen que dar 404 (no redirigir) para que Google las elimine. Va primero.
+/ v=:v /404.html 404!
+
+# Páginas del sitio anterior que Google todavía visita: van a su equivalente actual.
+# Solo en este dominio: en el hackeado, todo salvo la portada tiene que seguir en 404.
+https://visione.com.ar/carteles/letras-corporeas/* https://visione.com.ar/soluciones/letras-corporeas 301!
+https://www.visione.com.ar/carteles/letras-corporeas/* https://visione.com.ar/soluciones/letras-corporeas 301!
+https://visione.com.ar/carteles/marquesinas/* https://visione.com.ar/soluciones/marquesinas-y-carteles-salientes 301!
+https://www.visione.com.ar/carteles/marquesinas/* https://visione.com.ar/soluciones/marquesinas-y-carteles-salientes 301!
+https://visione.com.ar/carteles/carteles-salientes/* https://visione.com.ar/soluciones/marquesinas-y-carteles-salientes 301!
+https://www.visione.com.ar/carteles/carteles-salientes/* https://visione.com.ar/soluciones/marquesinas-y-carteles-salientes 301!
+https://visione.com.ar/carteles/* https://visione.com.ar/soluciones/carteleria 301!
+https://www.visione.com.ar/carteles/* https://visione.com.ar/soluciones/carteleria 301!
+https://visione.com.ar/grafica/vinilo-impreso-de-corte-vehicular/* https://visione.com.ar/soluciones/ploteo-de-vehiculos 301!
+https://www.visione.com.ar/grafica/vinilo-impreso-de-corte-vehicular/* https://visione.com.ar/soluciones/ploteo-de-vehiculos 301!
+https://visione.com.ar/grafica/banners-y-gigantografias/* https://visione.com.ar/soluciones/gigantografias 301!
+https://www.visione.com.ar/grafica/banners-y-gigantografias/* https://visione.com.ar/soluciones/gigantografias 301!
+https://visione.com.ar/grafica/* https://visione.com.ar/soluciones/grafica 301!
+https://www.visione.com.ar/grafica/* https://visione.com.ar/soluciones/grafica 301!
+https://visione.com.ar/gran-escala/* https://visione.com.ar/soluciones/totems-y-gran-formato 301!
+https://www.visione.com.ar/gran-escala/* https://visione.com.ar/soluciones/totems-y-gran-formato 301!
+https://visione.com.ar/iluminacion-led/* https://visione.com.ar/soluciones/carteles-led 301!
+https://www.visione.com.ar/iluminacion-led/* https://visione.com.ar/soluciones/carteles-led 301!
+https://visione.com.ar/proceso-de-trabajo/* https://visione.com.ar/sobre-nosotros 301!
+https://www.visione.com.ar/proceso-de-trabajo/* https://visione.com.ar/sobre-nosotros 301!
+https://visione.com.ar/empresa/* https://visione.com.ar/sobre-nosotros 301!
+https://www.visione.com.ar/empresa/* https://visione.com.ar/sobre-nosotros 301!
+https://visione.com.ar/home.asp https://visione.com.ar/ 301!
+https://www.visione.com.ar/home.asp https://visione.com.ar/ 301!
+
 # Clean domains: redirect all paths to visione.com.ar
 # www y http van directo al dominio principal (un solo salto).
 http://www.visione.com.ar/* https://visione.com.ar/:splat 301!
