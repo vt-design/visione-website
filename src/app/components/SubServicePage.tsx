@@ -34,6 +34,7 @@ type SubServiceData = {
   projects?: { title: string; items: { name: string; place: string; text: string; image: string }[] }
   faq: FaqItem[]
   related?: string[] // otras páginas de detalle para "Servicios relacionados"
+  price?: { amount: number; currency: string; unit: string } // precio de referencia sin IVA (solo para buscadores)
 }
 
 export const SUB_SERVICES = subServiceData as Record<string, SubServiceData>
@@ -79,6 +80,24 @@ function subServiceJsonLd(slug: string, d: SubServiceData) {
         areaServed: { "@type": "Country", name: "Argentina" },
         ...(d.related ? { isSimilarTo: d.related.map((s) => ({ "@id": `${SITE_URL}/soluciones/${s}#service` })) } : {}),
         isRelatedTo: { "@id": `${parentUrl}#service` },
+        ...(d.price
+          ? {
+              offers: {
+                "@type": "Offer",
+                url,
+                price: d.price.amount,
+                priceCurrency: d.price.currency,
+                priceSpecification: {
+                  "@type": "UnitPriceSpecification",
+                  price: d.price.amount,
+                  priceCurrency: d.price.currency,
+                  unitCode: "MTK",
+                  unitText: d.price.unit,
+                  valueAddedTaxIncluded: false,
+                },
+              },
+            }
+          : {}),
       },
       faqJsonLd(`${url}#faq`, d.faq),
       {

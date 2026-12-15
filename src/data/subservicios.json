@@ -926,7 +926,7 @@
     "subtitle": "Frentes, aleros, arcos y tótems revestidos en aluminio compuesto, con terminación uniforme y larga vida útil.",
     "seoH1": "Revestimiento de fachadas y frentes de locales en ACM (aluminio compuesto / Alucobond)",
     "seoTitle": "Revestimiento ACM (Alucobond) para Fachadas y Frentes | Visione",
-    "seoDescription": "Revestimiento en ACM (aluminio compuesto) para fachadas, frentes de locales, aleros y tótems, con letras corpóreas e iluminación. En CABA, GBA y todo el país.",
+    "seoDescription": "Revestimiento en ACM (Alucobond) para fachadas, frentes y tótems, con letras e iluminación. USD 170 + IVA el m² colocado. En CABA, GBA y todo el país.",
     "heroImg": "https://res.cloudinary.com/uxddjova/image/upload/v1795727934/revestimientos-fachada-acm-diggit-contrapicado-1hzcgl.webp",
     "heroFocus": "center",
     "images": [
@@ -1020,8 +1020,8 @@
         "a": "Sí. Además de fachadas, se usa en interiores para revestir columnas, mostradores, recepciones y paredes de showrooms, porque es liviano, rígido y tiene una terminación uniforme."
       },
       {
-        "q": "¿De qué depende el precio de un revestimiento en ACM?",
-        "a": "El precio por m² del ACM depende de la superficie a revestir, de la forma del frente (un plano recto es más simple que arcos, curvas o volúmenes), de la estructura de perfiles que hace falta, de la altura y el acceso para instalar, y de lo que se sume al revestimiento, como letras corpóreas o iluminación. Con fotos y medidas del frente te pasamos un presupuesto cerrado."
+        "q": "¿Cuánto cuesta el m² de revestimiento en ACM colocado?",
+        "a": "Como referencia, el m² de ACM colocado cuesta USD 170 más IVA. El presupuesto final depende de la superficie a revestir, de la forma del frente (un plano recto es más simple que arcos, curvas o volúmenes), de la estructura de perfiles que hace falta, de la altura y el acceso para instalar, y de lo que se sume al revestimiento, como letras corpóreas o iluminación. Con fotos y medidas del frente te pasamos un presupuesto cerrado."
       },
       {
         "q": "¿Cuánto tarda revestir un frente en ACM?",
@@ -1048,7 +1048,12 @@
       "revestimiento-chapa",
       "marquesinas-y-carteles-salientes",
       "totems-y-gran-formato"
-    ]
+    ],
+    "price": {
+      "amount": 170,
+      "currency": "USD",
+      "unit": "m²"
+    }
   },
   "revestimiento-chapa": {
     "parent": "revestimientos",
